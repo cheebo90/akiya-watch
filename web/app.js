@@ -434,13 +434,18 @@ function renderMap(list) {
       if (!userMove) return;
       userMove = false;
       clearTimeout(redoT);
-      redoT = setTimeout(() => {
-        const b = visibleBounds();
-        const tag = { k: "bbox", label: "Area visibile", b: [b.getSouth(), b.getWest(), b.getNorth(), b.getEast()] };
-        F = { ...F, places: [tag] }; store.set("filters", F); shown = PAGE;
-        keepView = true; mapTags?.draw(); render();
-      }, 350);
+      redoT = setTimeout(searchVisibleArea, 350);
     });
+    // "where am I" button under the zoom buttons
+    const Locate = L.Control.extend({ options: { position: "topleft" }, onAdd() {
+      const b = L.DomUtil.create("button", "leaflet-bar map-locate");
+      b.type = "button"; b.title = "Vai alla mia posizione"; b.setAttribute("aria-label", "Vai alla mia posizione");
+      b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="7.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3"/></svg>`;
+      L.DomEvent.disableClickPropagation(b);
+      b.onclick = () => locateMe(true);
+      return b;
+    } });
+    new Locate().addTo(map);
     // Esri unreachable: switch to OpenStreetMap so the map is never blank
     // a style that doesn't load (Mapbox token/quota, Esri down) gives way: Mapbox -> Esri, Esri -> OpenStreetMap
     const fallback = (name) => {
@@ -504,6 +509,8 @@ function renderMap(list) {
     map.on("popupclose", () => { popId = null; markListItem(false); });
     map._listHooked = true;
   }
+  // first time the map opens in this visit: centre it on you and show what's around (setting in ⚙︎, on by default)
+  if (!located && store.get("autoLocate", true)) { located = true; setTimeout(() => locateMe(false), 50); }
   renderMapList();
   const missing = list.length - markers.length;
   $("#result-count").textContent = `${list.length.toLocaleString("it-IT")} immobili` + (missing ? ` (${missing} senza posizione)` : "");
@@ -572,6 +579,50 @@ document.addEventListener("click", (e) => {
   ph.querySelector(".pp-count").textContent = `${n + 1} / ${pics.length}`;
   new Image().src = sized(pics[(n + 1) % pics.length], 480);  // next one ready
 }, true);
+
+/* search only inside what's on screen (after a pan/zoom, or after centring on you) */
+function searchVisibleArea() {
+  const b = visibleBounds();
+  const tag = { k: "bbox", label: "Area visibile", b: [b.getSouth(), b.getWest(), b.getNorth(), b.getEast()] };
+  F = { ...F, places: [tag] }; store.set("filters", F); shown = PAGE;
+  keepView = true; mapTags?.draw(); render();
+}
+
+/* your position: blue dot that follows you while you walk; the map centres on you when the map opens */
+let meMarker = null, meWatch = null, located = false;
+function showMe(pos) {
+  const ll = [pos.coords.latitude, pos.coords.longitude];
+  if (!meMarker) {
+    meMarker = L.marker(ll, { interactive: false, keyboard: false, zIndexOffset: 200000,
+      icon: L.divIcon({ className: "me-dot", html: "<span></span>", iconSize: [20, 20], iconAnchor: [10, 10] }) }).addTo(map);
+  } else meMarker.setLatLng(ll);
+  return ll;
+}
+function locateMe(manual) {
+  if (!navigator.geolocation || !map) { if (manual) alertBar("Il telefono non dà la posizione a questa pagina."); return; }
+  const btn = $(".map-locate"); btn?.classList.add("busy");
+  navigator.geolocation.getCurrentPosition((pos) => {
+    btn?.classList.remove("busy");
+    const ll = showMe(pos);
+    // start close (zoom 14); with nothing around (countryside) widen step by step, down to zoom 10
+    let z = 14;
+    const tryZoom = () => {
+      autoMove = true; map.setView(ll, z, { animate: false }); autoMove = false;
+      searchVisibleArea();
+      if (!mlInView.length && z > 10) { z--; setTimeout(tryZoom, 0); }
+    };
+    tryZoom();
+    if (meWatch == null) meWatch = navigator.geolocation.watchPosition(showMe, () => {}, { enableHighAccuracy: true, maximumAge: 15000 });
+  }, (err) => {
+    btn?.classList.remove("busy");
+    if (manual || err.code !== err.PERMISSION_DENIED) alertBar(err.code === err.PERMISSION_DENIED
+      ? "Posizione non consentita: abilitala per questo sito nelle impostazioni del browser." : "Posizione non disponibile ora, riprova tra poco.");
+  }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 });
+}
+function alertBar(msg) {
+  const el = document.createElement("div"); el.className = "map-toast"; el.textContent = msg;
+  map.getContainer().appendChild(el); setTimeout(() => el.remove(), 5000);
+}
 
 /* the part of the map you can actually see: not under the search bar, not cut off at the edges */
 function visibleBounds() {
@@ -934,17 +985,21 @@ function renderSettings() {
       <ul>${src}${warn}</ul>
     </section>
     <section><h3>Dispositivo</h3>
+      <label class="check"><input type="checkbox" id="auto-locate" ${store.get("autoLocate", true) ? "checked" : ""}> Apri la mappa sulla mia posizione</label>
+      <p class="note">Il telefono chiede il permesso la prima volta. La posizione resta sul telefono: serve solo a centrare la mappa e non viene salvata né inviata.</p>
       <p><button class="btn" id="forget">Dimentica passphrase</button></p>
     </section>`;
   $$("[data-a]").forEach((i) => i.addEventListener("change", () => {
     A[i.dataset.a] = i.value === "" ? "" : +i.value; store.set("assume", A);
   }));
+  $("#auto-locate").onchange = (e) => store.set("autoLocate", e.target.checked);
   $("#forget").onclick = () => { store.del("pass"); location.reload(); };
 }
 
 /* ---------------------------------------------------------------- boot */
 function setView(v) {
   VIEW = v; shown = PAGE;
+  if (["list", "map", "new", "favs"].includes(v)) store.set("lastView", v);
   $$(".tabs button").forEach((b) => b.classList.toggle("active", b.dataset.view === v));
   $("#view-list").hidden = !["list", "new", "favs"].includes(v);
   $("#view-map").hidden = v !== "map";
@@ -981,7 +1036,7 @@ function boot() {
   initFilters();
   initMapList();
   window.addEventListener("hashchange", route);
-  setView("list");
+  setView(store.get("lastView", "list"));  // reopen on the tab you used last (e.g. the map while you walk around)
   route();
 }
 
