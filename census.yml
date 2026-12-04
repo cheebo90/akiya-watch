@@ -1,52 +1,50 @@
 # Generato da `python -m scraper.census` — non modificare a mano: per correggere un sito copialo in akiyabanks.yml
-updated: '2026-11-05'
+updated: '2026-12-04'
 summary:
   hokkaido:
-    ok: 11
-    todo: 35
-    pdf: 41
+    ok: 10
+    todo: 36
+    pdf: 39
     delegated: 3
-    blocked: 1
-    unreachable: 31
+    unreachable: 30
   aomori:
     ok: 1
-    todo: 6
-    pdf: 9
+    todo: 7
+    pdf: 7
     delegated: 3
     unreachable: 6
   iwate:
-    ok: 1
-    todo: 7
+    todo: 6
     pdf: 10
     delegated: 2
     unreachable: 12
   miyagi:
     ok: 2
-    todo: 5
-    pdf: 4
-    terms: 1
+    todo: 4
+    pdf: 5
     unreachable: 12
   akita:
     ok: 5
     todo: 1
     pdf: 9
-    delegated: 2
+    delegated: 1
     robots: 1
     blocked: 1
-    unreachable: 7
+    unreachable: 8
   yamagata:
     ok: 2
-    todo: 7
-    pdf: 9
+    todo: 6
+    pdf: 7
     delegated: 1
-    unreachable: 12
+    unreachable: 13
   fukushima:
-    ok: 3
+    ok: 2
     todo: 9
-    pdf: 17
+    pdf: 13
     delegated: 3
     robots: 1
-    unreachable: 15
+    blocked: 1
+    unreachable: 14
   ibaraki:
     ok: 3
     todo: 14
@@ -57,7 +55,7 @@ summary:
   tochigi:
     ok: 6
     todo: 3
-    pdf: 5
+    pdf: 3
     delegated: 4
     robots: 1
     blocked: 2
@@ -65,26 +63,27 @@ summary:
   gunma:
     ok: 1
     todo: 5
-    pdf: 5
+    pdf: 4
     delegated: 2
     blocked: 1
     unreachable: 7
   saitama:
-    todo: 8
+    todo: 6
     pdf: 8
     delegated: 5
     robots: 1
     blocked: 1
-    unreachable: 20
+    unreachable: 21
   chiba:
-    todo: 8
-    pdf: 10
+    ok: 1
+    todo: 7
+    pdf: 11
     delegated: 2
-    unreachable: 19
+    blocked: 8
+    unreachable: 10
   tokyo:
-    todo: 4
+    todo: 5
     pdf: 1
-    terms: 1
     unreachable: 4
   kanagawa:
     ok: 2
@@ -92,14 +91,14 @@ summary:
     pdf: 4
     unreachable: 10
   niigata:
-    ok: 7
-    todo: 6
-    pdf: 3
+    ok: 6
+    todo: 5
+    pdf: 4
     robots: 1
-    unreachable: 11
+    unreachable: 12
   toyama:
     ok: 1
-    todo: 5
+    todo: 4
     pdf: 2
     delegated: 1
     unreachable: 7
@@ -109,89 +108,88 @@ summary:
     pdf: 5
     unreachable: 10
   fukui:
-    ok: 3
-    todo: 3
-    pdf: 9
+    ok: 2
+    todo: 4
+    pdf: 5
     unreachable: 4
   yamanashi:
+    ok: 1
     todo: 5
     pdf: 8
-    unreachable: 8
+    unreachable: 7
   nagano:
-    ok: 14
-    todo: 18
-    pdf: 15
+    ok: 15
+    todo: 16
+    pdf: 14
     delegated: 1
     blocked: 1
     unreachable: 14
   gifu:
-    ok: 5
-    todo: 10
-    pdf: 7
-    delegated: 4
-    unreachable: 9
+    ok: 4
+    todo: 7
+    pdf: 8
+    delegated: 3
+    unreachable: 10
   shizuoka:
-    ok: 2
-    todo: 5
+    ok: 3
+    todo: 7
     pdf: 2
     blocked: 2
-    unreachable: 12
+    unreachable: 8
   aichi:
     ok: 1
     todo: 25
     pdf: 6
     unreachable: 7
   mie:
-    ok: 4
+    ok: 6
     todo: 5
-    pdf: 6
+    pdf: 3
     delegated: 1
     unreachable: 9
   shiga:
-    ok: 1
     todo: 5
-    pdf: 4
-    unreachable: 9
+    pdf: 6
+    unreachable: 8
   kyoto:
-    ok: 1
     todo: 3
-    pdf: 7
-    unreachable: 9
+    pdf: 6
+    blocked: 1
+    unreachable: 7
   osaka:
     todo: 2
-    pdf: 8
+    pdf: 7
     delegated: 2
     unreachable: 15
   hyogo:
-    ok: 7
+    ok: 8
     todo: 7
-    pdf: 11
+    pdf: 9
     delegated: 2
     robots: 1
-    unreachable: 11
+    unreachable: 12
   nara:
     ok: 10
     todo: 4
     pdf: 5
     robots: 1
-    blocked: 1
-    unreachable: 7
+    unreachable: 8
   wakayama:
     ok: 1
     todo: 1
-    pdf: 3
+    pdf: 2
     delegated: 1
     unreachable: 2
   tottori:
-    ok: 3
-    todo: 8
+    ok: 4
+    todo: 6
     pdf: 3
     delegated: 1
     robots: 1
     unreachable: 8
   shimane:
     ok: 3
-    todo: 5
+    todo: 2
     pdf: 2
     robots: 1
     unreachable: 6
@@ -199,54 +197,54 @@ summary:
     ok: 1
     todo: 5
     pdf: 7
-    delegated: 3
+    delegated: 2
     blocked: 3
-    unreachable: 6
+    unreachable: 7
   hiroshima:
-    ok: 3
+    ok: 2
     todo: 4
     pdf: 7
-    blocked: 4
-    unreachable: 8
+    blocked: 1
+    unreachable: 11
   yamaguchi:
-    ok: 6
-    todo: 1
-    pdf: 3
+    ok: 5
+    todo: 2
+    pdf: 4
     delegated: 1
-    unreachable: 7
+    unreachable: 6
   tokushima:
     ok: 1
-    pdf: 4
+    pdf: 3
     delegated: 2
     unreachable: 7
   kagawa:
     ok: 1
     todo: 2
-    pdf: 2
     delegated: 1
     unreachable: 2
   ehime:
-    ok: 9
+    ok: 10
     todo: 3
-    pdf: 3
-    unreachable: 5
+    pdf: 1
+    blocked: 1
+    unreachable: 3
   kochi:
     ok: 5
     todo: 14
     pdf: 3
-    unreachable: 9
+    unreachable: 8
   fukuoka:
-    ok: 5
-    todo: 14
+    ok: 6
+    todo: 12
     pdf: 14
     blocked: 3
-    unreachable: 11
+    unreachable: 10
   saga:
-    ok: 1
-    todo: 8
+    ok: 2
+    todo: 7
     pdf: 1
     delegated: 2
-    unreachable: 8
+    unreachable: 6
   nagasaki:
     ok: 2
     todo: 3
@@ -254,29 +252,29 @@ summary:
     blocked: 1
     unreachable: 6
   kumamoto:
-    ok: 5
-    todo: 13
-    pdf: 2
+    ok: 7
+    todo: 9
+    pdf: 1
     blocked: 6
-    unreachable: 13
+    unreachable: 14
   oita:
     ok: 3
-    todo: 6
+    todo: 3
     pdf: 2
-    unreachable: 6
-  miyazaki:
-    ok: 1
-    todo: 12
-    pdf: 3
     blocked: 1
     unreachable: 6
+  miyazaki:
+    ok: 2
+    todo: 9
+    pdf: 3
+    blocked: 2
+    unreachable: 5
   kagoshima:
     ok: 3
-    todo: 7
-    pdf: 8
+    todo: 6
+    pdf: 10
     delegated: 1
-    terms: 2
-    unreachable: 12
+    unreachable: 11
   okinawa:
     ok: 1
     todo: 3
@@ -288,13 +286,6 @@ sites:
   list: https://yuni-sumai.com/
   status: ok
   found: 27
-- id: hokkaido-www-town-kaminokuni-lg-jp-37d9df
-  prefecture: hokkaido
-  name: 上ノ国町空き家バンク制度
-  list: http://www.town.kaminokuni.lg.jp/hotnews/detail/00002141.html
-  status: ok
-  found: 3
-  detail: /hotnews/detail/\d+\.html$
 - id: hokkaido-www-town-moseushi-hokkaido-jp-347d5c
   prefecture: hokkaido
   name: 妹背牛町移住・定住情報
@@ -320,7 +311,7 @@ sites:
   name: 旭川不動産情報
   list: http://www.iri.ne.jp/property/search.php/b?chiiki=1&t%5B%5D=1061
   status: ok
-  found: 59
+  found: 63
 - id: hokkaido-www-iri-ne-jp-d108a2
   prefecture: hokkaido
   name: 旭川不動産情報
@@ -332,13 +323,13 @@ sites:
   name: 旭川不動産情報【IRI】
   list: http://www.iri.ne.jp/
   status: ok
-  found: 35
+  found: 33
 - id: hokkaido-higashikawa-town-jp-1eb516
   prefecture: hokkaido
   name: 東川町空き家情報バンク
   list: https://higashikawa-town.jp/akiyabank
   status: ok
-  found: 5
+  found: 4
   detail: /akiyabank/estate/\d+/\d+$
 - id: hokkaido-www-town-shintotsukawa-lg-jp-ad9ee2
   prefecture: hokkaido
@@ -384,6 +375,12 @@ sites:
   list: http://www.town.mukawa.lg.jp/
   status: todo
   note: schede non riconosciute automaticamente
+- id: hokkaido-www-town-kaminokuni-lg-jp-37d9df
+  prefecture: hokkaido
+  name: 上ノ国町空き家バンク制度
+  list: http://www.town.kaminokuni.lg.jp/hotnews/detail/00002141.html
+  status: todo
+  note: schede non riconosciute automaticamente
 - id: hokkaido-www-town-kamifurano-hokkaido-jp-88fe75
   prefecture: hokkaido
   name: 上富良野町移住相談窓口(空家・空き地情報)
@@ -427,22 +424,10 @@ sites:
   list: https://www.city.kitahiroshima.hokkaido.jp/akichiakiya/
   status: todo
   note: schede non riconosciute automaticamente
-- id: hokkaido-www-kuriyama-iju-com-e69a65
-  prefecture: hokkaido
-  name: 北海道栗山町空き家バンク公式WEBサイト
-  list: http://www.kuriyama-iju.com/akiya/index.html
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: hokkaido-www-kiyosato-e10-com-d9f666
   prefecture: hokkaido
   name: 北海道清里町きよさと移住情報
   list: https://www.kiyosato-e10.com/akiya_bank.html
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: hokkaido-www-town-mashike-hokkaido-jp-af2025
-  prefecture: hokkaido
-  name: 増毛町空き家・空き地情報
-  list: https://www.town.mashike.hokkaido.jp/migration/housing/jutaku-tochi/index.html
   status: todo
   note: schede non riconosciute automaticamente
 - id: hokkaido-www-town-sobetsu-lg-jp-97051f
@@ -474,12 +459,6 @@ sites:
   prefecture: hokkaido
   name: 新得町空き家情報
   list: https://www.shintoku-town.jp/kurashi/sumai_kotsu_snow/akiya_jouhou/akiya/
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: hokkaido-www-town-higashikagura-lg-jp-c97333
-  prefecture: hokkaido
-  name: 東神楽町HP
-  list: https://www.town.higashikagura.lg.jp/docs/739.html
   status: todo
   note: schede non riconosciute automaticamente
 - id: hokkaido-www-city-utashinai-hokkaido-jp-e2ac3f
@@ -525,10 +504,29 @@ sites:
   list: http://www.town.rebun.hokkaido.jp/hotnews/category/171.html
   status: todo
   note: schede non riconosciute automaticamente
+- id: hokkaido-www-city-sunagawa-hokkaido-jp-31ce97
+  prefecture: hokkaido
+  name: 空き家・空き地情報
+  list: https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/news/akiyabankkousinn.html
+  moved_from: https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/juutaku/akiya-akichi.html
+  status: todo
+  note: schede non riconosciute automaticamente
+- id: hokkaido-www-town-rankoshi-hokkaido-jp-40ca92
+  prefecture: hokkaido
+  name: 空家利活用情報提供事業
+  list: http://www.town.rankoshi.hokkaido.jp/iju_teiju/post_4.html
+  status: todo
+  note: schede non riconosciute automaticamente
 - id: hokkaido-www-town-nakatombetsu-hokkaido-jp-ccdbb7
   prefecture: hokkaido
   name: 空家情報登録制度
   list: https://www.town.nakatombetsu.hokkaido.jp/bunya/5234
+  status: todo
+  note: schede non riconosciute automaticamente
+- id: hokkaido-www-town-okoppe-lg-jp-c9eace
+  prefecture: hokkaido
+  name: 興部町空き家・空き地情報バンク
+  list: https://www.town.okoppe.lg.jp/cms/section/kikaku/nbm3tm000000119h.html
   status: todo
   note: schede non riconosciute automaticamente
 - id: hokkaido-www-town-kunneppu-hokkaido-jp-2a6275
@@ -616,18 +614,6 @@ sites:
   list: https://www.town.yakumo.lg.jp/soshiki/kensetsu/content0315.html
   status: pdf
   note: 3 PDF
-- id: hokkaido-www-town-kembuchi-hokkaido-jp-24e6c1
-  prefecture: hokkaido
-  name: 剣淵町空き家空き地情報
-  list: https://www.town.kembuchi.hokkaido.jp/kurashi/まちづくり/住まいに関すること/空き地・空き家情報/
-  status: pdf
-  note: 10 PDF
-- id: hokkaido-www-city-hokuto-hokkaido-jp-a6694e
-  prefecture: hokkaido
-  name: 北斗市空き家バンク
-  list: https://www.city.hokuto.hokkaido.jp/docs/akiyabank.html
-  status: pdf
-  note: 20 PDF
 - id: hokkaido-www-rausu-town-jp-fe8cdf
   prefecture: hokkaido
   name: 北海道羅臼町
@@ -663,13 +649,13 @@ sites:
   name: 室蘭市空家バンク
   list: http://www.city.muroran.lg.jp/main/org7310/bank.html
   status: pdf
-  note: 1 PDF
+  note: 4 PDF
 - id: hokkaido-www-town-koshimizu-hokkaido-jp-485572
   prefecture: hokkaido
   name: 小清水町空家バンク制度
   list: https://www.town.koshimizu.hokkaido.jp/hotnews/detail/00004303.html
   status: pdf
-  note: 7 PDF
+  note: 8 PDF
 - id: hokkaido-www-town-horokanai-hokkaido-jp-ecd08e
   prefecture: hokkaido
   name: 幌加内町空き家バンク実施のお知らせ
@@ -680,10 +666,10 @@ sites:
 - id: hokkaido-www-town-horonobe-lg-jp-e80b83
   prefecture: hokkaido
   name: 幌延町空き家・空き地バンク
-  list: https://www.town.horonobe.lg.jp/www4/section/jumin/le009f000001c67k.html
+  list: https://www.town.horonobe.lg.jp/www4/section/jumin/le009f000001bwt4.html
   moved_from: https://www.town.horonobe.lg.jp/www4/section/kikakuseisaku/le009f000001c67k.html
   status: pdf
-  note: 15 PDF
+  note: 8 PDF
 - id: hokkaido-www-town-makubetsu-lg-jp-48108e
   prefecture: hokkaido
   name: 幕別町空き地・空き家バンク
@@ -702,6 +688,12 @@ sites:
   list: https://www.town.honbetsu.hokkaido.jp/web/migration/index.html
   status: pdf
   note: 3 PDF
+- id: hokkaido-www-town-higashikagura-lg-jp-c97333
+  prefecture: hokkaido
+  name: 東神楽町HP
+  list: https://www.town.higashikagura.lg.jp/docs/739.html
+  status: pdf
+  note: 1 PDF
 - id: hokkaido-www-city-nemuro-hokkaido-jp-19c021
   prefecture: hokkaido
   name: 根室市空き地・空き家バンク
@@ -756,19 +748,18 @@ sites:
   list: http://www.town.fukushima.hokkaido.jp/移住/akiya/jouhou/
   status: pdf
   note: 3 PDF
+- id: hokkaido-www-town-chippubetsu-hokkaido-jp-6f7e2a
+  prefecture: hokkaido
+  name: 秩父別町空き家・空き地情報提供制度
+  list: https://www.town.chippubetsu.hokkaido.jp/category/detail.html?category=life&content=230
+  status: pdf
+  note: 14 PDF
 - id: hokkaido-www-ijyuu-com-cc3761
   prefecture: hokkaido
   name: 移住.com
   list: https://www.ijyuu.com/
   status: pdf
   note: 3 PDF
-- id: hokkaido-www-city-sunagawa-hokkaido-jp-31ce97
-  prefecture: hokkaido
-  name: 空き家・空き地情報
-  list: https://www.city.sunagawa.hokkaido.jp/shisei/kikaku_keikaku/ijuu/index.html
-  moved_from: https://www.city.sunagawa.hokkaido.jp/seikatsu_kurashi/juutaku/akiya-akichi.html
-  status: pdf
-  note: 5 PDF
 - id: hokkaido-www-town-erimo-lg-jp-48e052
   prefecture: hokkaido
   name: 空き家情報登録制度
@@ -793,12 +784,6 @@ sites:
   list: https://www.town.haboro.lg.jp/izyu-teijyu/akiya/
   status: pdf
   note: 13 PDF
-- id: hokkaido-www-town-okoppe-lg-jp-c9eace
-  prefecture: hokkaido
-  name: 興部町空き家・空き地情報バンク
-  list: https://www.town.okoppe.lg.jp/cms/section/kikaku/nbm3tm000000119h.html
-  status: pdf
-  note: 2 PDF
 - id: hokkaido-www-town-uryu-hokkaido-jp-38eeb0
   prefecture: hokkaido
   name: 雨竜町空地・空き家バンク
@@ -836,11 +821,6 @@ sites:
   list: https://www.town.hokkaido-ikeda.lg.jp/kurashi/jutaku/390.html
   status: delegated
   note: rimanda a LIFULL/At Home
-- id: http://www.town.rankoshi.hokkaido.jp/iju_teiju/post_4.html
-  prefecture: hokkaido
-  name: 空家利活用情報提供事業
-  list: http://www.town.rankoshi.hokkaido.jp/iju_teiju/post_4.html
-  status: blocked
 - id: hokkaido-www-city-akabira-hokkaido-jp-d184cd
   prefecture: hokkaido
   name: あかびら住みかエール制度について
@@ -936,11 +916,6 @@ sites:
   name: 浦幌町空き家・空き地バンク制度
   list: https://www.urahoro.jp/iju_teiju/03_akiya_bank/akiya_bank.html
   status: unreachable
-- id: hokkaido-www-town-chippubetsu-hokkaido-jp-6f7e2a
-  prefecture: hokkaido
-  name: 秩父別町空き家・空き地情報提供制度
-  list: https://www.town.chippubetsu.hokkaido.jp/category/detail.html?category=life&content=230
-  status: unreachable
 - id: hokkaido-www-town-shimizu-hokkaido-jp-4d2108
   prefecture: hokkaido
   name: 空き地・空き家情報提供事業
@@ -1002,6 +977,12 @@ sites:
   list: http://www.city.goshogawara.lg.jp/ijuu/akiya/index.html
   status: ok
   found: 8
+- id: aomori-www-town-oirase-aomori-jp-9d5a78
+  prefecture: aomori
+  name: おいらせ町空き家バンク
+  list: https://www.town.oirase.aomori.jp/soshiki/1232/akiyabank.html
+  status: todo
+  note: schede non riconosciute automaticamente
 - id: aomori-www-ondenya-jp-edd50b
   prefecture: aomori
   name: おんでニャさいと
@@ -1038,12 +1019,6 @@ sites:
   list: https://www.city.hirakawa.lg.jp/kurashi/sumai/akiya/hirosakikeniki_akiyabank.html
   status: todo
   note: schede non riconosciute automaticamente
-- id: aomori-www-town-oirase-aomori-jp-9d5a78
-  prefecture: aomori
-  name: おいらせ町空き家バンク
-  list: https://www.town.oirase.aomori.jp/soshiki/1232/akiyabank.html
-  status: pdf
-  note: 1 PDF
 - id: aomori-www-town-rokunohe-aomori-jp-cd03c9
   prefecture: aomori
   name: 六戸町空き家バンク
@@ -1068,7 +1043,7 @@ sites:
   name: 平内町空き家等バンク制度
   list: http://www.town.hiranai.aomori.jp/index.cfm/6,11953,16,244,html
   status: pdf
-  note: 15 PDF
+  note: 16 PDF
 - id: aomori-www-town-tohoku-lg-jp-3cc06d
   prefecture: aomori
   name: 東北町空き家バンク
@@ -1080,13 +1055,7 @@ sites:
   name: 田子町空き家・空き地バンク
   list: http://www.town.takko.lg.jp/index.cfm/9,0,23,222,html
   status: pdf
-  note: 82 PDF
-- id: aomori-www-town-hashikami-lg-jp-0f5e33
-  prefecture: aomori
-  name: 階上町ホームページ
-  list: http://www.town.hashikami.lg.jp/index.cfm/7,9759,107,304,html
-  status: pdf
-  note: 6 PDF
+  note: 88 PDF
 - id: aomori-www-kazamaura-jp-2cadf2
   prefecture: aomori
   name: 風間浦村
@@ -1141,23 +1110,10 @@ sites:
   name: 空き家等情報バンク制度
   list: http://www.town.shichinohe.lg.jp/kurashi/izyusien/akiya/post-85.html
   status: unreachable
-- id: iwate-dekurasu-tono-jp-2bb216
-  prefecture: iwate
-  name: で・くらす遠野
-  list: https://dekurasu-tono.jp/
-  status: ok
-  found: 3
-  detail: /\?post_type=vacant\-house\&p=\d+\&preview=true$
 - id: iwate-www-city-ichinoseki-iwate-jp-88e4fd
   prefecture: iwate
   name: あばいん一関
   list: https://www.city.ichinoseki.iwate.jp/ijyu/bank/
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: iwate-www-iitoko-hanamaki-jp-100e74
-  prefecture: iwate
-  name: いいトコ花巻
-  list: http://www.iitoko-hanamaki.jp/
   status: todo
   note: schede non riconosciute automaticamente
 - id: iwate-kitakami-akiya-net-ff0985
@@ -1191,18 +1147,18 @@ sites:
   list: http://www.town.hirono.iwate.jp/docs/2016072900016/
   status: todo
   note: schede non riconosciute automaticamente
+- id: iwate-dekurasu-tono-jp-2bb216
+  prefecture: iwate
+  name: で・くらす遠野
+  list: https://dekurasu-tono.jp/
+  status: pdf
+  note: 3 PDF
 - id: iwate-www-town-iwaizumi-lg-jp-1d73f6
   prefecture: iwate
   name: 岩泉町空き家・空き地バンク
   list: https://www.town.iwaizumi.lg.jp/docs/2020111100015/
   status: pdf
   note: 8 PDF
-- id: iwate-www-city-takizawa-iwate-jp-f1cebe
-  prefecture: iwate
-  name: 滝沢市空き家バンク
-  list: http://www.city.takizawa.iwate.jp/life/taki_kurashi/toshikei/_12872.html
-  status: pdf
-  note: 6 PDF
 - id: iwate-www-vill-tanohata-iwate-jp-46d1ec
   prefecture: iwate
   name: 田野畑村HP
@@ -1227,7 +1183,7 @@ sites:
   list: https://www.town.karumai.iwate.jp/article/mokuteki/hikkoshi/jutakusumai/entry-basename.html
   moved_from: http://www.town.karumai.iwate.jp/mokuteki/hikkoshi/jutakusumai/post-448.html
   status: pdf
-  note: 10 PDF
+  note: 9 PDF
 - id: iwate-www-town-sumita-iwate-jp-c5312e
   prefecture: iwate
   name: 空き家情報
@@ -1239,13 +1195,13 @@ sites:
   name: 金ケ崎町空き家バンク
   list: https://www.town.kanegasaki.iwate.jp/categories/bunya/teijyu/sumai/akiyabank/
   status: pdf
-  note: 6 PDF
+  note: 7 PDF
 - id: iwate-www-town-shizukuishi-iwate-jp-2143e5
   prefecture: iwate
   name: 雫石町空き家バンク
   list: http://www.town.shizukuishi.iwate.jp/docs/2014121000274/
   status: pdf
-  note: 10 PDF
+  note: 9 PDF
 - id: iwate-takatakurashi-jp-9e1ae2
   prefecture: iwate
   name: 高田暮らし
@@ -1338,12 +1294,6 @@ sites:
   status: ok
   found: 2
   detail: /kurashi/tochi/akiya/touroku/index\.html$
-- id: miyagi-ju-pita-com-ca13a9
-  prefecture: miyagi
-  name: 丸森町移住・定住サポートセンター
-  list: https://ju-pita.com/akiya/
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: miyagi-osaki-ijyu-support-jp-0eebb4
   prefecture: miyagi
   name: 宮城おおさき移住支援センターcu:rus
@@ -1380,7 +1330,7 @@ sites:
   name: 女川町空き家等活用情報提供事業
   list: https://www.town.onagawa.miyagi.jp/onagawa_akiya.html
   status: pdf
-  note: 109 PDF
+  note: 110 PDF
 - id: miyagi-www-town-miyagi-matsushima-lg-jp-cbefb1
   prefecture: miyagi
   name: 松島町空き家バンク
@@ -1393,14 +1343,13 @@ sites:
   name: 涌谷町空き家バンク
   list: http://www.town.wakuya.miyagi.jp/kurashi/sekatsu/akiya/akiyabank.html
   status: pdf
-  note: 17 PDF
-  needs_jp: true
+  note: 18 PDF
 - id: miyagi-www-pref-miyagi-jp-e22cda
   prefecture: miyagi
   name: 空き家等対策について
   list: https://www.pref.miyagi.jp/soshiki/juutaku/akiyataisaku.html
-  status: todo
-  note: da ricontrollare (falso positivo del controllo regolamento)
+  status: pdf
+  note: 4 PDF
 - id: miyagi-www-town-kami-miyagi-jp-10661a
   prefecture: miyagi
   name: 加美町空き家バンク
@@ -1466,7 +1415,7 @@ sites:
   name: 大館市空き家バンク
   list: https://odate-akiya-bank.jimdofree.com/
   status: ok
-  found: 102
+  found: 105
 - id: akita-www-city-yokote-lg-jp-a9aef5
   prefecture: akita
   name: 横手市ホームページ
@@ -1486,7 +1435,7 @@ sites:
   name: 秋田市空き家バンク
   list: https://www.city.akita.lg.jp/kurashi/sumai/1007425/1008156/index.html
   status: ok
-  found: 59
+  found: 67
   detail: /kurashi/sumai/\d+/\d+/\d+/\d+\.html$
 - id: akita-kazuno-gurashi-jp-14714a
   prefecture: akita
@@ -1494,7 +1443,7 @@ sites:
   list: https://kazuno-gurashi.jp/akiya_bank
   status: ok
   found: 16
-  detail: /akiya_bank/%e\d+%\d+%a\d+%e\d+%bb%b\d+no\d+$
+  detail: /akiya_bank/%e\d+%\d+%a\d+%e\d+%bb%b\d+no\-\d+$
 - id: akita-www-town-hachirogata-akita-jp-c73483
   prefecture: akita
   name: 空き家バンクについて
@@ -1550,19 +1499,13 @@ sites:
   name: 羽後町空き家バンク(羽後町HP)
   list: https://www.town.ugo.lg.jp/life/detail.html?id=2092&category_id=174
   status: pdf
-  note: 7 PDF
+  note: 6 PDF
 - id: akita-www-city-noshiro-lg-jp-a66519
   prefecture: akita
   name: 能代市空き家バンクのお知らせ
   list: https://www.city.noshiro.lg.jp/sangyo/iju-teiju/akiya-bank/10074
   status: pdf
-  note: 192 PDF
-- id: akita-www-a-iju-jp-7fafe1
-  prefecture: akita
-  name: あきた暮らし"はじめの一歩
-  list: https://www.a-iju.jp/live/akiya/
-  status: delegated
-  note: rimanda a LIFULL/At Home
+  note: 100 PDF
 - id: akita-gojome-net-4fb6e4
   prefecture: akita
   name: 五城目移住宣言
@@ -1579,6 +1522,11 @@ sites:
   name: 北秋田市ホームページ
   list: https://www.city.kitaakita.akita.jp/archive/contents-5637
   status: blocked
+- id: akita-www-a-iju-jp-7fafe1
+  prefecture: akita
+  name: あきた暮らし"はじめの一歩
+  list: https://www.a-iju.jp/live/akiya/
+  status: unreachable
 - id: akita-www-city-nikaho-akita-jp-e65d33
   prefecture: akita
   name: にかほ市公式ホームページ
@@ -1626,7 +1574,7 @@ sites:
   list: http://www.yuza-iju.com/
   status: ok
   found: 7
-  detail: /no\-\d+\-nishiyuza/$
+  detail: /no\-\d+\-fukura/$
 - id: yamagata-www-city-obanazawa-yamagata-jp-76bf0d
   prefecture: yamagata
   name: おばなざわ空き家情報サイト
@@ -1649,12 +1597,6 @@ sites:
   prefecture: yamagata
   name: 川西町空き家バンク物件一覧
   list: https://www.town.kawanishi.yamagata.jp/kurashi/jutaku/akiyabank.html
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: yamagata-www-town-shonai-lg-jp-36dbc1
-  prefecture: yamagata
-  name: 庄内町定住支援サイト
-  list: http://www.town.shonai.lg.jp/teizyu/index.html
   status: todo
   note: schede non riconosciute automaticamente
 - id: yamagata-www-city-shinjo-yamagata-jp-7cc39d
@@ -1688,18 +1630,6 @@ sites:
   moved_from: http://www.vill.ohkura.yamagata.jp/ohkura/akiya/
   status: pdf
   note: 5 PDF
-- id: yamagata-www-city-tendo-yamagata-jp-f7e4e5
-  prefecture: yamagata
-  name: 天童市空き家バンク
-  list: https://www.city.tendo.yamagata.jp/lifeinfo/sumai/akiyabanku_tourokuakiya.html
-  status: pdf
-  note: 9 PDF
-- id: yamagata-www-city-yamagata-yamagata-lg-jp-2584f7
-  prefecture: yamagata
-  name: 山形市空き家バンク
-  list: https://www.city.yamagata-yamagata.lg.jp/kurashi/tochi/1006582/1006583/1002505.html
-  status: pdf
-  note: 22 PDF
 - id: yamagata-asahi-iju-com-46e53c
   prefecture: yamagata
   name: 山形県朝日町の暮らし
@@ -1718,7 +1648,6 @@ sites:
   list: https://www.town.iide.yamagata.jp/001/akiyajyouhou_1.html
   status: pdf
   note: 17 PDF
-  needs_jp: true
 - id: yamagata-www-vill-sakegawa-yamagata-jp-88fa63
   prefecture: yamagata
   name: 鮭川村HP「空き家バンク」ページ
@@ -1761,6 +1690,11 @@ sites:
   name: 山辺町空き家バンク
   list: https://www.town.yamanobe.yamagata.jp/soshiki/5/akiya-akiyabank.html
   status: unreachable
+- id: yamagata-www-town-shonai-lg-jp-36dbc1
+  prefecture: yamagata
+  name: 庄内町定住支援サイト
+  list: http://www.town.shonai.lg.jp/teizyu/index.html
+  status: unreachable
 - id: yamagata-www-city-murayama-lg-jp-3c09aa
   prefecture: yamagata
   name: 村山市空き家空き地バンク
@@ -1791,20 +1725,12 @@ sites:
   name: 高畠町空家対策
   list: https://www.town.takahata.yamagata.jp/kurashi/juminnokatahe/sumai/1608.html
   status: unreachable
-- id: fukushima-ky-uhouse-jp-9aa553
-  prefecture: fukushima
-  name: こおりやま空家バンク
-  list: https://ky-uhouse.jp/pages/86/
-  status: ok
-  found: 20
-  detail: /pages/\d+/detail=\d+/b_id=\d+/r_id=\d+/$
 - id: fukushima-www-vill-tamakawa-fukushima-jp-78b28d
   prefecture: fukushima
   name: 玉川村空き家・空き地バンク
   list: http://www.vill.tamakawa.fukushima.jp/akiya/
   status: ok
   found: 5
-  detail: /akiya/vacant\-house\-bank/$
 - id: fukushima-akiyaichiba-info-cd0fdc
   prefecture: fukushima
   name: 空家市場ふくしま
@@ -1812,6 +1738,12 @@ sites:
   status: ok
   found: 18
   detail: /fukushima/aizu/nishiaizumachi/\d+$
+- id: fukushima-ky-uhouse-jp-9aa553
+  prefecture: fukushima
+  name: こおりやま空家バンク
+  list: https://ky-uhouse.jp/
+  status: todo
+  note: schede non riconosciute automaticamente
 - id: fukushima-tamura-ijyu-jp-4bb643
   prefecture: fukushima
   name: たむらぐらし。
@@ -1848,12 +1780,6 @@ sites:
   list: https://narahamirai.com/support/bank/
   status: todo
   note: schede non riconosciute automaticamente
-- id: fukushima-fukushima-akiyabank-jp-7bb9b5
-  prefecture: fukushima
-  name: 福島市空き家バンク
-  list: https://fukushima-akiyabank.jp/
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: fukushima-www-pref-fukushima-lg-jp-c58eb7
   prefecture: fukushima
   name: 福島県移住ポータルサイト「ふくしまぐらし。」
@@ -1866,12 +1792,6 @@ sites:
   list: http://nishiaizu-life.com/nishiaizu-realestate/
   status: todo
   note: schede non riconosciute automaticamente
-- id: fukushima-www-town-shimogo-fukushima-jp-667cc0
-  prefecture: fukushima
-  name: 下郷町空き家・空き地バンク
-  list: https://www.town.shimogo.fukushima.jp/life/sumai/1153.html
-  status: pdf
-  note: 4 PDF
 - id: fukushima-www-town-aizubange-fukushima-jp-8a3b63
   prefecture: fukushima
   name: 会津坂下町空き家バンク
@@ -1884,12 +1804,6 @@ sites:
   list: https://www.town.tadami.lg.jp/akiyabank/index.html
   status: pdf
   note: 13 PDF
-- id: fukushima-www-city-kitakata-fukushima-jp-da9bed
-  prefecture: fukushima
-  name: 喜多方市空き家バンク
-  list: https://www.city.kitakata.fukushima.jp/soshiki/toshiseibi/13812.html
-  status: pdf
-  note: 14 PDF
 - id: fukushima-www-vill-otama-fukushima-jp-26600f
   prefecture: fukushima
   name: 大玉村空き家バンク
@@ -1907,31 +1821,25 @@ sites:
   name: 川俣町空き家等バンク
   list: https://www.town.kawamata.lg.jp/site/kurashi-tetsuzuki/akiyatoubank.html
   status: pdf
-  note: 46 PDF
+  note: 45 PDF
 - id: fukushima-www-k-labo-or-jp-69fa78
   prefecture: fukushima
   name: 川内村空き家バンク
   list: https://www.k-labo.or.jp/publics/index/47/
   status: pdf
-  note: 2 PDF
-- id: fukushima-www-town-yanaizu-fukushima-jp-53e523
-  prefecture: fukushima
-  name: 柳津町移住・定住ページ
-  list: http://www.town.yanaizu.fukushima.jp/docs/2016032200019/
-  status: pdf
-  note: 17 PDF
+  note: 9 PDF
 - id: fukushima-www-town-namie-fukushima-jp-ca34e7
   prefecture: fukushima
   name: 浪江町空き家・空き地バンク
   list: https://www.town.namie.fukushima.jp/life/13/17/48/
   status: pdf
-  note: 177 PDF
+  note: 179 PDF
 - id: fukushima-www-city-shirakawa-fukushima-jp-d7da49
   prefecture: fukushima
   name: 白河市空き家バンク
   list: http://www.city.shirakawa.fukushima.jp/page/page002523.html
   status: pdf
-  note: 40 PDF
+  note: 32 PDF
 - id: fukushima-www-town-bandai-fukushima-jp-2af102
   prefecture: fukushima
   name: 磐梯町空き家バンク
@@ -1944,18 +1852,12 @@ sites:
   list: https://akiya-iwaki.com
   status: pdf
   note: 1 PDF
-- id: fukushima-www-city-fukushima-date-lg-jp-45929d
-  prefecture: fukushima
-  name: 空き家バンク登録物件一覧
-  list: https://www.city.fukushima-date.lg.jp/soshiki/11/11412.html
-  status: pdf
-  note: 21 PDF
 - id: fukushima-www-town-kaneyama-fukushima-jp-1cc7ef
   prefecture: fukushima
   name: 金山町空家情報
   list: https://www.town.kaneyama.fukushima.jp/site/akiyajyoho/
   status: pdf
-  note: 11 PDF
+  note: 6 PDF
 - id: fukushima-www-town-kagamiishi-fukushima-jp-e84dad
   prefecture: fukushima
   name: 鏡石町空き家バンク
@@ -1991,6 +1893,11 @@ sites:
   name: 葛尾村移住ポータルサイト
   list: https://www.katsurao-concierge.com/blank
   status: robots
+- id: http://www.town.mishima.fukushima.jp/chiiki_seisakuka/22158
+  prefecture: fukushima
+  name: 三島町空き家バンク
+  list: http://www.town.mishima.fukushima.jp/chiiki_seisakuka/22158
+  status: blocked
 - id: fukushima-www-town-koori-fukushima-jp-ab8896
   prefecture: fukushima
   name: 「献上桃の郷こおり」移住定住促進空家バンクについて
@@ -2000,11 +1907,6 @@ sites:
   prefecture: fukushima
   name: もとみや空き家バンク
   list: https://www.city.motomiya.lg.jp/site/teijyu/akiya-bank.html
-  status: unreachable
-- id: fukushima-www-town-mishima-fukushima-jp-e83e07
-  prefecture: fukushima
-  name: 三島町空き家バンク
-  list: http://www.town.mishima.fukushima.jp/chiiki_seisakuka/22158
   status: unreachable
 - id: fukushima-aizuwakamatsu-iju-jp-664b96
   prefecture: fukushima
@@ -2278,7 +2180,6 @@ sites:
   list: https://oyama-akiya.jp/
   status: ok
   found: 7
-  detail: /property/\d+\-\d+%e\d+%\d+%\d+%e\d+%a\d+%b\d+%e\d+%b\d+%b\d+%e\d+%\d+%\d+/$
 - id: tochigi-www-tochigi-akiya-jp-729f4c
   prefecture: tochigi
   name: 栃木市空き家バンク あったか住まいるバンク
@@ -2317,18 +2218,6 @@ sites:
   list: https://www.town.motegi.tochigi.jp/teiju/akiyabank
   status: pdf
   note: 1 PDF
-- id: tochigi-www-city-ohtawara-tochigi-jp-96f95c
-  prefecture: tochigi
-  name: 大田原市空き家バンク登録物件
-  list: https://www.city.ohtawara.tochigi.jp/docs/2014092500025/
-  status: pdf
-  note: 3 PDF
-- id: tochigi-www-city-ohtawara-tochigi-jp-149bd2
-  prefecture: tochigi
-  name: 大田原市空き家等情報バンク
-  list: https://www.city.ohtawara.tochigi.jp/docs/2014062700028/
-  status: pdf
-  note: 31 PDF
 - id: tochigi-www-town-tochigi-haga-lg-jp-e41012
   prefecture: tochigi
   name: 芳賀町空き家バンク制度
@@ -2340,7 +2229,7 @@ sites:
   name: 那須町空き家バンク事業
   list: https://www.town.nasu.lg.jp/0094/info-0000000022-1.html
   status: pdf
-  note: 26 PDF
+  note: 30 PDF
 - id: tochigi-www-tochigi-iju-jp-be5115
   prefecture: tochigi
   name: ベリーマッチとちぎ栃木県移住・定住促進サイト
@@ -2420,7 +2309,7 @@ sites:
   name: 群馬県片品村空き家&仕事バンク
   list: https://katashina-iju.jp/
   status: ok
-  found: 5
+  found: 7
 - id: gunma-www-town-minakami-gunma-jp-72ef8a
   prefecture: gunma
   name: みなかみ町空き家バンク
@@ -2457,13 +2346,6 @@ sites:
   list: https://www.vill.showa.gunma.jp/kurashi/kurashi/jyutaku/2017-0224-1515-29.html
   status: pdf
   note: 13 PDF
-- id: gunma-www-city-shibukawa-lg-jp-acaab9
-  prefecture: gunma
-  name: 渋川市空き家バンク
-  list: http://www.city.shibukawa.lg.jp/ijyu-site/kurashi/000048/000052/p005590.html
-  moved_from: http://www.city.shibukawa.lg.jp/kurashi/sumai/akiya/p005590.html
-  status: pdf
-  note: 11 PDF
 - id: gunma-www-town-tamamura-lg-jp-6d261d
   prefecture: gunma
   name: 空き家について 玉村町
@@ -2534,12 +2416,6 @@ sites:
   name: 長野原町空き家バンク物件一覧
   list: https://www.naganohara-town.com/izyuunavi/bukkenkensaku/
   status: unreachable
-- id: saitama-www-chichibuakiyabank-com-839e55
-  prefecture: saitama
-  name: ちちぶ空き家バンクホームページ
-  list: http://www.chichibuakiyabank.com
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: saitama-chichibuakiyabank-com-76efbd
   prefecture: saitama
   name: ちちぶ空き家バンクホームページ
@@ -2562,12 +2438,6 @@ sites:
   prefecture: saitama
   name: 埼北空き家バンク
   list: https://akiyabank.saihoku-ijuu.com/
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: saitama-toda-akiya-jp-35db3f
-  prefecture: saitama
-  name: 戸田市空き家バンク
-  list: https://toda-akiya.jp/
   status: todo
   note: schede non riconosciute automaticamente
 - id: saitama-www-city-okegawa-lg-jp-7b6a77
@@ -2715,6 +2585,11 @@ sites:
   name: 志木市空き家等バンクへの登録物件について
   list: https://www.city.shiki.lg.jp/sp/index.cfm/37,69676,161,1377,html
   status: unreachable
+- id: saitama-toda-akiya-jp-35db3f
+  prefecture: saitama
+  name: 戸田市空き家バンク
+  list: https://toda-akiya.jp/
+  status: unreachable
 - id: saitama-www-city-niiza-lg-jp-07d3d5
   prefecture: saitama
   name: 新座市空家バンク
@@ -2770,16 +2645,17 @@ sites:
   name: 鴻巣市空家バンク
   list: http://www.city.kounosu.saitama.jp/kurashi/1/8/1579651709235.html
   status: unreachable
+- id: chiba-www-town-nagara-chiba-jp-5052ef
+  prefecture: chiba
+  name: 長柄町空き家バンク
+  list: http://www.town.nagara.chiba.jp/soshiki/2/1628.html
+  status: ok
+  found: 7
+  detail: /soshiki/\d+/\d+\.html$
 - id: chiba-furusato-kamogawa-net-140b91
   prefecture: chiba
   name: 「かも住」 空き家バンク一覧
   list: http://furusato-kamogawa.net/akiyabank
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: chiba-www-city-ichihara-chiba-jp-e48eec
-  prefecture: chiba
-  name: 「空き家情報」の募集・紹介(空き家バンク制度)
-  list: http://www.city.ichihara.chiba.jp/kurashi/sumai/akiyatoutaisaku/akiya_banku.html
   status: todo
   note: schede non riconosciute automaticamente
 - id: chiba-uji-isumi-com-d3d745
@@ -2818,6 +2694,12 @@ sites:
   list: http://www.vill.chosei.chiba.jp/category/1-3-9-0-0.html
   status: todo
   note: schede non riconosciute automaticamente
+- id: chiba-www-city-ichihara-chiba-jp-e48eec
+  prefecture: chiba
+  name: 「空き家情報」の募集・紹介(空き家バンク制度)
+  list: http://www.city.ichihara.chiba.jp/kurashi/sumai/akiyatoutaisaku/akiya_banku.html
+  status: pdf
+  note: 2 PDF
 - id: chiba-www-town-mutsuzawa-chiba-jp-9f0bde
   prefecture: chiba
   name: おしらせ・空き家物件情報
@@ -2829,7 +2711,7 @@ sites:
   name: 匝瑳市空き家バンク
   list: https://www.city.sosa.lg.jp/page/page000264.html
   status: pdf
-  note: 12 PDF
+  note: 14 PDF
 - id: chiba-www-city-futtsu-lg-jp-cf7aa7
   prefecture: chiba
   name: 富津市空家バンク
@@ -2842,6 +2724,12 @@ sites:
   list: https://www.city.tomisato.lg.jp/0000009699.html
   status: pdf
   note: 13 PDF
+- id: chiba-www-town-onjuku-chiba-jp-a13182
+  prefecture: chiba
+  name: 御宿町空き家バンク
+  list: http://www.town.onjuku.chiba.jp/sub5/1/9/
+  status: pdf
+  note: 3 PDF
 - id: chiba-www-city-togane-chiba-jp-ea7772
   prefecture: chiba
   name: 東金市空き家バンク
@@ -2871,13 +2759,7 @@ sites:
   name: 長南町空き家情報バンク
   list: https://www.town.chonan.chiba.jp/kurashi/jutaku/akiya/
   status: pdf
-  note: 18 PDF
-- id: chiba-www-town-nagara-chiba-jp-5052ef
-  prefecture: chiba
-  name: 長柄町空き家バンク
-  list: http://www.town.nagara.chiba.jp/site/naga-life/1907.html
-  status: pdf
-  note: 1 PDF
+  note: 20 PDF
 - id: chiba-www-city-yachimata-lg-jp-6ff854
   prefecture: chiba
   name: 八街市空き家バンク
@@ -2890,6 +2772,46 @@ sites:
   list: https://www.city.choshi.chiba.jp/sisei/teiju/akiyabank.html
   status: delegated
   note: rimanda a LIFULL/At Home
+- id: http://www.akiya-navi.com/sakura_akiya_bank/info.php
+  prefecture: chiba
+  name: 佐倉市空き家・空き地バンク
+  list: http://www.akiya-navi.com/sakura_akiya_bank/info.php
+  status: blocked
+- id: http://www.akiya-navi.com/katsuura_akiya_bank/
+  prefecture: chiba
+  name: 千葉県勝浦市空き家バンク
+  list: http://www.akiya-navi.com/katsuura_akiya_bank/
+  status: blocked
+- id: http://www.akiya-navi.com/minamiboso_akiya_bank/
+  prefecture: chiba
+  name: 南房総市空き家バンク
+  list: http://www.akiya-navi.com/minamiboso_akiya_bank/
+  status: blocked
+- id: http://www.akiya-navi.com/tako_akiya_bank/
+  prefecture: chiba
+  name: 多古町空き家バンク
+  list: http://www.akiya-navi.com/tako_akiya_bank/
+  status: blocked
+- id: http://www.akiya-navi.com/unari_akiya_bank/
+  prefecture: chiba
+  name: 成田市空き家バンク
+  list: http://www.akiya-navi.com/unari_akiya_bank/
+  status: blocked
+- id: http://www.akiya-navi.com/kozaki_akiya_bank/guidance.php
+  prefecture: chiba
+  name: 神崎町空き家バンク
+  list: http://www.akiya-navi.com/kozaki_akiya_bank/guidance.php
+  status: blocked
+- id: http://www.akiya-navi.com/kyonan_akiya_bank
+  prefecture: chiba
+  name: 鋸南町空き家バンク
+  list: http://www.akiya-navi.com/kyonan_akiya_bank
+  status: blocked
+- id: http://www.akiya-navi.com/katori_akiya_bank/
+  prefecture: chiba
+  name: 香取市空き家バンク
+  list: http://www.akiya-navi.com/katori_akiya_bank/
+  status: blocked
 - id: chiba-ichinomiya-iju-jp-459b4b
   prefecture: chiba
   name: ICHINOMIYA Clip
@@ -2900,30 +2822,10 @@ sites:
   name: 九十九里町空き家バンク
   list: https://www.town.kujukuri.chiba.jp/0000003412.html
   status: unreachable
-- id: chiba-www-akiya-navi-com-271427
-  prefecture: chiba
-  name: 佐倉市空き家・空き地バンク
-  list: http://www.akiya-navi.com/sakura_akiya_bank/info.php
-  status: unreachable
-- id: chiba-www-akiya-navi-com-5afeb3
-  prefecture: chiba
-  name: 千葉県勝浦市空き家バンク
-  list: http://www.akiya-navi.com/katsuura_akiya_bank/
-  status: unreachable
-- id: chiba-www-akiya-navi-com-7948ab
-  prefecture: chiba
-  name: 南房総市空き家バンク
-  list: http://www.akiya-navi.com/minamiboso_akiya_bank/
-  status: unreachable
 - id: chiba-www-city-inzai-lg-jp-b46b57
   prefecture: chiba
   name: 印西市空き家バンク
   list: https://www.city.inzai.lg.jp/0000010639.html
-  status: unreachable
-- id: chiba-www-akiya-navi-com-d23325
-  prefecture: chiba
-  name: 多古町空き家バンク
-  list: http://www.akiya-navi.com/tako_akiya_bank/
   status: unreachable
 - id: chiba-www-town-otaki-chiba-jp-b9efdd
   prefecture: chiba
@@ -2934,16 +2836,6 @@ sites:
   prefecture: chiba
   name: 大網白里市空き家バンク
   list: https://www.city.oamishirasato.lg.jp/0000008042.html
-  status: unreachable
-- id: chiba-www-town-onjuku-chiba-jp-a13182
-  prefecture: chiba
-  name: 御宿町空き家バンク
-  list: http://www.town.onjuku.chiba.jp/sub5/1/9/
-  status: unreachable
-- id: chiba-www-akiya-navi-com-5942d5
-  prefecture: chiba
-  name: 成田市空き家バンク
-  list: http://www.akiya-navi.com/unari_akiya_bank/
   status: unreachable
 - id: chiba-www-city-abiko-chiba-jp-6af35a
   prefecture: chiba
@@ -2965,25 +2857,10 @@ sites:
   name: 栄町空き家バンク
   list: http://www.town.sakae.chiba.jp/index.php?code=3120
   status: unreachable
-- id: chiba-www-akiya-navi-com-779c0f
-  prefecture: chiba
-  name: 神崎町空き家バンク
-  list: http://www.akiya-navi.com/kozaki_akiya_bank/guidance.php
-  status: unreachable
 - id: chiba-www-city-mobara-chiba-jp-f7c637
   prefecture: chiba
   name: 茂原市空き家バンク
   list: http://www.city.mobara.chiba.jp/0000003934.html
-  status: unreachable
-- id: chiba-www-akiya-navi-com-192b8c
-  prefecture: chiba
-  name: 鋸南町空き家バンク
-  list: http://www.akiya-navi.com/kyonan_akiya_bank
-  status: unreachable
-- id: chiba-www-akiya-navi-com-68fa5d
-  prefecture: chiba
-  name: 香取市空き家バンク
-  list: http://www.akiya-navi.com/katori_akiya_bank/
   status: unreachable
 - id: tokyo-www-town-hachijo-tokyo-jp-6b2830
   prefecture: tokyo
@@ -2995,6 +2872,12 @@ sites:
   prefecture: tokyo
   name: 大島町空き家バンク
   list: https://www.oshima-akiya.jp/
+  status: todo
+  note: schede non riconosciute automaticamente
+- id: tokyo-www-juutakuseisaku-metro-tokyo-lg-jp-6d734f
+  prefecture: tokyo
+  name: 東京都空家情報サイト
+  list: https://www.juutakuseisaku.metro.tokyo.lg.jp/akiya/
   status: todo
   note: schede non riconosciute automaticamente
 - id: tokyo-vill-kouzushima-tokyo-jp-6424e5
@@ -3015,12 +2898,6 @@ sites:
   list: https://www.niijima.com/teijyu/bukken.html
   status: pdf
   note: 3 PDF
-- id: tokyo-www-juutakuseisaku-metro-tokyo-lg-jp-6d734f
-  prefecture: tokyo
-  name: 東京都空家情報サイト
-  list: https://www.juutakuseisaku.metro.tokyo.lg.jp/akiya/
-  status: todo
-  note: da ricontrollare (falso positivo del controllo regolamento)
 - id: tokyo-www-town-okutama-tokyo-jp-e5f84a
   prefecture: tokyo
   name: 奥多摩町0円空家バンク
@@ -3053,7 +2930,7 @@ sites:
   name: 山北町空き家バンク・住まい情報
   list: http://www.town.yamakita.kanagawa.jp/category/13-1-2-0-0.html
   status: ok
-  found: 31
+  found: 29
   detail: /\d+\.html$
 - id: kanagawa-www-town-ninomiya-kanagawa-jp-3e640b
   prefecture: kanagawa
@@ -3078,7 +2955,7 @@ sites:
   name: 大磯町空き家バンク
   list: http://www.town.oiso.kanagawa.jp/sangyo/akiya/11804.html
   status: pdf
-  note: 5 PDF
+  note: 6 PDF
 - id: kanagawa-town-matsuda-kanagawa-jp-3c9781
   prefecture: kanagawa
   name: 松田町空家・空地バンク
@@ -3159,7 +3036,7 @@ sites:
   name: 佐渡市空き家情報システム
   list: https://www.city.sado.niigata.jp/z_ot/u_i_turn/housing/index/index.shtml
   status: ok
-  found: 145
+  found: 152
   detail: /site/ijyu/\d+\.html$
 - id: niigata-iju-tsunan-org-a5fd53
   prefecture: niigata
@@ -3174,13 +3051,6 @@ sites:
   list: http://www.city.murakami.lg.jp/site/akiya-bank/
   status: ok
   found: 12
-- id: niigata-www-city-shibata-lg-jp-6eb8ea
-  prefecture: niigata
-  name: 空き家バンク物件情報
-  list: https://www.city.shibata.lg.jp/kurashi/iju/akiya/index.html
-  status: ok
-  found: 11
-  detail: /kurashi/iju/akiya/\d+\.html$
 - id: niigata-sumai-mitsuke-com-06872c
   prefecture: niigata
   name: 見附市公式中古住宅紹介サイト 豊かな住まい
@@ -3225,12 +3095,6 @@ sites:
   moved_from: http://www.vill.yahiko.niigata.jp/life/life_home/
   status: todo
   note: schede non riconosciute automaticamente
-- id: niigata-www-city-nagaoka-niigata-jp-ff288a
-  prefecture: niigata
-  name: 長岡市空き家バンク
-  list: http://www.city.nagaoka.niigata.jp/akiya/
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: niigata-www-city-ojiya-niigata-jp-022953
   prefecture: niigata
   name: 小千谷市空き家情報バンク
@@ -3243,12 +3107,18 @@ sites:
   list: https://www.city.kashiwazaki.lg.jp/soshikiichiran/toshiseibibu/kenchikujutakuka/3/3/1/6632.html
   status: pdf
   note: 2 PDF
+- id: niigata-www-city-shibata-lg-jp-6eb8ea
+  prefecture: niigata
+  name: 空き家バンク物件情報
+  list: https://www.city.shibata.lg.jp/kurashi/iju/akiya/index.html
+  status: pdf
+  note: 12 PDF
 - id: niigata-www-vill-sekikawa-niigata-jp-7b8bc0
   prefecture: niigata
   name: 関川村空き家・空き地バンク
   list: http://www.vill.sekikawa.niigata.jp/life/13/696/index.html
   status: pdf
-  note: 57 PDF
+  note: 59 PDF
 - id: niigata-www-vill-kariwa-niigata-jp-0598ad
   prefecture: niigata
   name: 刈羽村空き家バンク
@@ -3304,6 +3174,11 @@ sites:
   name: 胎内市空き家バンク
   list: http://www.city.tainai.niigata.jp/shiyakusho/akiyabank/index.html
   status: unreachable
+- id: niigata-www-city-nagaoka-niigata-jp-ff288a
+  prefecture: niigata
+  name: 長岡市空き家バンク
+  list: http://www.city.nagaoka.niigata.jp/akiya/
+  status: unreachable
 - id: niigata-furusato-aga-jp-858693
   prefecture: niigata
   name: 阿賀町空き家等情報登録制度
@@ -3329,13 +3204,6 @@ sites:
   moved_from: https://toyama-teiju.jp/housebank
   status: todo
   note: schede non riconosciute automaticamente
-- id: toyama-himi-akiya-net-cce862
-  prefecture: toyama
-  name: 氷見市空き家情報バンク
-  list: https://himi-akiya.net/property/10007/
-  moved_from: https://himi-akiya.net/index_sp.html
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: toyama-www-tonami-life-net-5f4c1d
   prefecture: toyama
   name: 砺波市空き家バンク
@@ -3359,7 +3227,7 @@ sites:
   name: 黒部市空家・空地情報バンク
   list: https://www.city.kurobe.toyama.jp/category/page.aspx?servno=6122
   status: pdf
-  note: 9 PDF
+  note: 10 PDF
 - id: toyama-www-vill-funahashi-toyama-jp-78ea30
   prefecture: toyama
   name: 舟橋村空き家情報バンク
@@ -3451,7 +3319,7 @@ sites:
   list: https://www.town.shika.lg.jp/life/1/6/23/
   moved_from: https://www.town.shika.lg.jp/machiseibi/kenchiku/akiya-bank.html
   status: pdf
-  note: 7 PDF
+  note: 4 PDF
 - id: ishikawa-www-city-hakusan-lg-jp-e6491b
   prefecture: ishikawa
   name: 白山市空き家バンク
@@ -3526,14 +3394,8 @@ sites:
   name: オオノグラシ
   list: http://onogurashi.jp/
   status: ok
-  found: 19
+  found: 20
   detail: /housing/\d+/$
-- id: fukui-www1-city-obama-fukui-jp-9811d1
-  prefecture: fukui
-  name: 福井県小浜市定住移住情報サイト「おばまで暮らそ」
-  list: http://www1.city.obama.fukui.jp/obm/teiju/?post_type=akiya&cftsearch%5Bname%5D%5B0%5D%5B%5D=&cftsearch_submit=1
-  status: ok
-  found: 13
 - id: fukui-www-city-sabae-fukui-jp-fffecf
   prefecture: fukui
   name: 鯖江市空き家情報バンク
@@ -3545,6 +3407,12 @@ sites:
   prefecture: fukui
   name: いけだガイド
   list: https://www.e-ikeda.jp/iju/
+  status: todo
+  note: schede non riconosciute automaticamente
+- id: fukui-www1-city-obama-fukui-jp-9811d1
+  prefecture: fukui
+  name: 福井県小浜市定住移住情報サイト「おばまで暮らそ」
+  list: http://www1.city.obama.fukui.jp/obm/teiju/?post_type=akiya&cftsearch%5Bname%5D%5B0%5D%5B%5D=&cftsearch_submit=1
   status: todo
   note: schede non riconosciute automaticamente
 - id: fukui-info-pref-fukui-jp-638436
@@ -3559,36 +3427,12 @@ sites:
   list: http://www.echizen-ouchinavi.jp/
   status: todo
   note: schede non riconosciute automaticamente
-- id: fukui-www-city-awara-lg-jp-4e7ef1
-  prefecture: fukui
-  name: あわら市空き家情報バンク
-  list: http://www.city.awara.lg.jp/mokuteki/life/jyutaku1/p001478.html
-  status: pdf
-  note: 118 PDF
-- id: fukui-www-town-ohi-fukui-jp-34156d
-  prefecture: fukui
-  name: おおい町空き家情報バンク
-  list: https://www.town.ohi.fukui.jp/1221/7029/p18959.html
-  status: pdf
-  note: 9 PDF
-- id: fukui-www-city-katsuyama-fukui-jp-2e8d9a
-  prefecture: fukui
-  name: 勝山市 空き家情報バンク
-  list: https://www.city.katsuyama.fukui.jp/soshiki/16/410.html
-  status: pdf
-  note: 23 PDF
 - id: fukui-www-minamiechizen-iju-jp-498e31
   prefecture: fukui
   name: 南越前町移住定住サイト 南えちぜん暮らし
   list: http://www.minamiechizen-iju.jp/news/185/
   status: pdf
   note: 1 PDF
-- id: fukui-www-town-minamiechizen-lg-jp-f2d1a9
-  prefecture: fukui
-  name: 南越前町空き家・空き地情報バンク
-  list: http://www.town.minamiechizen.lg.jp/izyu/akiyajyouhou/p001143.html
-  status: pdf
-  note: 24 PDF
 - id: fukui-www-city-fukui-sakai-lg-jp-c379c7
   prefecture: fukui
   name: 坂井市 空き家情報バンク
@@ -3601,19 +3445,19 @@ sites:
   name: 永平寺町空き家等情報バンク
   list: http://www.town.eiheiji.lg.jp/200/206/209/p002294.html
   status: pdf
-  note: 30 PDF
+  note: 35 PDF
 - id: fukui-www-city-fukui-lg-jp-1f3e5f
   prefecture: fukui
   name: 福井市空き家情報バンク
   list: http://www.city.fukui.lg.jp/kurasi/jutaku/akiyataisaku/p003410.html
   status: pdf
-  note: 7 PDF
+  note: 23 PDF
 - id: fukui-www-town-echizen-fukui-jp-293e66
   prefecture: fukui
   name: 越前町空き家情報バンク
   list: https://www.town.echizen.fukui.jp/kurashi/04/09/p004049.html
   status: pdf
-  note: 39 PDF
+  note: 40 PDF
 - id: fukui-www-city-tsuruga-lg-jp-12baf0
   prefecture: fukui
   name: 敦賀市空き家・空き地情報バンク
@@ -3634,6 +3478,13 @@ sites:
   name: 高浜町空き家空き地情報バンク
   list: http://pinto-takahama.jp/
   status: unreachable
+- id: yamanashi-www-vill-doshi-lg-jp-3eff5b
+  prefecture: yamanashi
+  name: 道志村空き家バンク
+  list: http://www.vill.doshi.lg.jp/akiyabank/
+  status: ok
+  found: 7
+  detail: /akiyabank/info\.php\?no=\d+$
 - id: yamanashi-you-fujiyoshida-jp-405151
   prefecture: yamanashi
   name: YOU FUJIYOSHIDA
@@ -3681,32 +3532,31 @@ sites:
   name: 大月市空き家バンク制度
   list: http://www.city.otsuki.yamanashi.jp/shisei/shisaku_keikaku/akiyabanku.html
   status: pdf
-  note: 28 PDF
+  note: 27 PDF
 - id: yamanashi-www-town-fujikawaguchiko-lg-jp-fe5d76
   prefecture: yamanashi
   name: 富士河口湖町空き家バンク制度
   list: https://www.town.fujikawaguchiko.lg.jp/info/info.php?if_id=67&ka_id=25
   status: pdf
   note: 2 PDF
-- id: yamanashi-www-city-yamanashi-yamanashi-jp-155e09
-  prefecture: yamanashi
-  name: 山梨市ホームページ
-  list: https://www.city.yamanashi.yamanashi.jp/site/iju/1930.html
-  moved_from: https://www.city.yamanashi.yamanashi.jp/citizen/docs/bank.html
-  status: pdf
-  note: 235 PDF
 - id: yamanashi-www-town-ichikawamisato-yamanashi-jp-d29bb2
   prefecture: yamanashi
   name: 市川三郷町空き家バンク
   list: http://www.town.ichikawamisato.yamanashi.jp/40administration/05Kensetsu/2019-0331-1249-23.html
   status: pdf
   note: 32 PDF
+- id: yamanashi-www-city-koshu-yamanashi-jp-03bfb1
+  prefecture: yamanashi
+  name: 甲州らいふ
+  list: https://www.city.koshu.yamanashi.jp/iju/akiya/
+  status: pdf
+  note: 1 PDF
 - id: yamanashi-www-city-kofu-yamanashi-jp-9d23bb
   prefecture: yamanashi
   name: 甲府市空き家バンク
   list: https://www.city.kofu.yamanashi.jp/nanboku/machi/sumai/kekaku/aki.html
   status: pdf
-  note: 72 PDF
+  note: 75 PDF
 - id: yamanashi-www-city-tsuru-yamanashi-jp-be2f6f
   prefecture: yamanashi
   name: 空き家バンクの利用方法・物件一覧
@@ -3728,20 +3578,15 @@ sites:
   name: 山中湖村空き家・空き店舗バンク
   list: https://www.vill.yamanakako.lg.jp/docs/2019032500011/
   status: unreachable
-- id: yamanashi-www-city-koshu-yamanashi-jp-03bfb1
+- id: yamanashi-www-city-yamanashi-yamanashi-jp-155e09
   prefecture: yamanashi
-  name: 甲州らいふ
-  list: https://www.city.koshu.yamanashi.jp/iju/akiya/
+  name: 山梨市ホームページ
+  list: https://www.city.yamanashi.yamanashi.jp/citizen/docs/bank.html
   status: unreachable
 - id: yamanashi-www-city-kai-yamanashi-jp-07958e
   prefecture: yamanashi
   name: 甲斐市空家バンク
   list: https://www.city.kai.yamanashi.jp/soshikinogoannai/shokokankoka/shokorodogakari/6/1/index.html
-  status: unreachable
-- id: yamanashi-www-vill-doshi-lg-jp-3eff5b
-  prefecture: yamanashi
-  name: 道志村空き家バンク
-  list: http://www.vill.doshi.lg.jp/akiyabank/
   status: unreachable
 - id: yamanashi-nirasaki-iju-com-71f91f
   prefecture: yamanashi
@@ -3760,6 +3605,14 @@ sites:
   status: ok
   found: 16
   detail: /iju/live/akiya/house/\d+\.html$
+- id: nagano-www-town-agematsu-nagano-jp-395aae
+  prefecture: nagano
+  name: 上松町空き家バンク制度
+  list: http://www.town.agematsu.nagano.jp/kurashi/sumai_seikatsu/tochi/akiya.html
+  moved_from: http://www.town.agematsu.nagano.jp/gyousei/kurashi/Planning_finance/akiya.html
+  status: ok
+  found: 2
+  detail: /kurashi/sumai_seikatsu/tochi/akiya_ichiran\.html$
 - id: nagano-www-vill-takayama-nagano-jp-d7b280
   prefecture: nagano
   name: 信州高山村空き家バンク
@@ -3778,7 +3631,7 @@ sites:
   name: 東御市空き家バンク
   list: http://akiya.city.tomi.nagano.jp/
   status: ok
-  found: 21
+  found: 20
   detail: /\d+/\d+/\d+no\d+\.html$
 - id: nagano-www-town-matsukawa-lg-jp-77d14a
   prefecture: nagano
@@ -3830,7 +3683,7 @@ sites:
   name: 飯山市空き家バンク
   list: https://furusato-iiyama.net/akiyabank/land/
   status: ok
-  found: 7
+  found: 6
   detail: /akiyabank/usedhouse/$
 - id: nagano-www-city-iida-lg-jp-b934fa
   prefecture: nagano
@@ -3874,12 +3727,6 @@ sites:
   prefecture: nagano
   name: 千曲市空き家バンク
   list: http://akiya.city.chikuma.lg.jp
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: nagano-azumino-ijyu-jp-6f20a9
-  prefecture: nagano
-  name: 安曇野市空き家バンク
-  list: https://azumino-ijyu.jp/akiyabank/
   status: todo
   note: schede non riconosciute automaticamente
 - id: nagano-go2miyada-net-1140f1
@@ -3943,12 +3790,6 @@ sites:
   list: http://nagano-akiyabank.jp/
   status: todo
   note: schede non riconosciute automaticamente
-- id: nagano-www-city-saku-nagano-jp-2dd657
-  prefecture: nagano
-  name: 長野県佐久市空き家バンク おいでなんし!佐久
-  list: https://www.city.saku.nagano.jp/sakunikurasu/kanko/oidenanshi/index.html
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: nagano-www-town-kiso-com-fc301e
   prefecture: nagano
   name: 開田高原保健休養地物件情報
@@ -3961,13 +3802,6 @@ sites:
   list: https://go-iijima.nagano.jp/tag_normal/house/
   status: pdf
   note: 1 PDF
-- id: nagano-www-town-agematsu-nagano-jp-395aae
-  prefecture: nagano
-  name: 上松町空き家バンク制度
-  list: http://www.town.agematsu.nagano.jp/kurashi/sumai_seikatsu/tochi/akiya.html
-  moved_from: http://www.town.agematsu.nagano.jp/gyousei/kurashi/Planning_finance/akiya.html
-  status: pdf
-  note: 33 PDF
 - id: nagano-www-town-shimosuwa-lg-jp-0ac502
   prefecture: nagano
   name: 下諏訪町空き家情報バンク
@@ -3986,12 +3820,6 @@ sites:
   list: http://www.town.nagiso.nagano.jp/gennkinamatidukuri/akiyatou_bank/akiya_bank.html
   status: pdf
   note: 2 PDF
-- id: nagano-www-vill-tenryu-jp-a92b90
-  prefecture: nagano
-  name: 天龍村空き家バンク
-  list: http://www.vill-tenryu.jp/notice/administrative/ijyu/ijyu_kurasu/ijyu_akiyabank/
-  status: pdf
-  note: 12 PDF
 - id: nagano-otarigurashi-com-e1fec4
   prefecture: nagano
   name: 小谷村移住なび
@@ -4015,7 +3843,7 @@ sites:
   name: 朝日村公式サイト
   list: https://www.vill.asahi.nagano.jp/official/lifescenekarasagasu/hikkoshi_sumai/840.html
   status: pdf
-  note: 10 PDF
+  note: 9 PDF
 - id: nagano-www-vill-kijimadaira-lg-jp-3c729c
   prefecture: nagano
   name: 木島平村空き家バンク
@@ -4046,6 +3874,13 @@ sites:
   list: https://www.vill.nagano-toyooka.lg.jp/21oidenansyo/01akiya/index.html
   status: pdf
   note: 8 PDF
+- id: nagano-www-town-nagano-takamori-lg-jp-110983
+  prefecture: nagano
+  name: 高森町空き家情報バンク
+  list: https://www.town.nagano-takamori.lg.jp/docs/85169.html
+  moved_from: https://www.town.nagano-takamori.lg.jp/soshiki/4/2/5/377.html
+  status: pdf
+  note: 5 PDF
 - id: nagano-www-city-okaya-lg-jp-f2959d
   prefecture: nagano
   name: 岡谷市空き家バンク情報
@@ -4107,6 +3942,11 @@ sites:
   name: 長和町空き家バンク
   list: https://town.nagawa.nagano.jp/docs/2016031800098/
   status: unreachable
+- id: nagano-www-city-saku-nagano-jp-2dd657
+  prefecture: nagano
+  name: 長野県佐久市空き家バンク おいでなんし!佐久
+  list: https://www.city.saku.nagano.jp/sakunikurasu/kanko/oidenanshi/index.html
+  status: unreachable
 - id: nagano-www-vill-ookuwa-nagano-jp-f1ac18
   prefecture: nagano
   name: 長野県大桑村空き家情報バンク
@@ -4122,11 +3962,6 @@ sites:
   name: 須坂市空き家バンク
   list: https://www.city.suzaka.nagano.jp/kurasuzaka/index.php
   status: unreachable
-- id: nagano-www-town-nagano-takamori-lg-jp-110983
-  prefecture: nagano
-  name: 高森町空き家情報バンク
-  list: https://www.town.nagano-takamori.lg.jp/soshiki/4/2/5/377.html
-  status: unreachable
 - id: gifu-akiya-yaotsu-jp-671427
   prefecture: gifu
   name: 八百津町空き家バンク「ほぼ山不動産」
@@ -4138,7 +3973,7 @@ sites:
   name: 川辺町空き家バンク
   list: https://www.kawabe-gifu.jp/?page_id=16351
   status: ok
-  found: 12
+  found: 14
 - id: gifu-www-city-kaizu-lg-jp-eb1960
   prefecture: gifu
   name: 空家バンク制度
@@ -4146,13 +3981,6 @@ sites:
   status: ok
   found: 4
   detail: /kurashi/\d+\.html$
-- id: gifu-minokamojikan-jp-be9ed4
-  prefecture: gifu
-  name: 美濃加茂市移住・定住情報サイト みのかも時間
-  list: https://minokamojikan.jp/%e7%89%a9%e4%bb%b6%e6%83%85%e5%a0%b1%e3%82%92%e7%99%bb%e9%8c%b2%e3%81%97%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81%ef%bc%88%e2%84%96%ef%bc%96%ef%bc%93%e6%9c%ac%e9%83%b7%e7%94%ba%ef%bc%89-2-2-3-2/
-  status: ok
-  found: 2
-  detail: /akiya_info/%e\d+%\d+%\d+%ef%bc%\d+%ef%bc%\d+%e\d+%\d+%\d+%e\d+%b\d+%\d+d%e\d+%\d+%\d+%e\d+%\d+%ba/$
 - id: gifu-www-sekikurashi-com-e473f6
   prefecture: gifu
   name: 関市移住定住ポータルサイト
@@ -4163,12 +3991,6 @@ sites:
   prefecture: gifu
   name: つながるナビ
   list: https://www.vill.higashishirakawa.gifu.jp/kurashi/sumai/akiya/
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: gifu-mitake-gurashi-jp-3bc49f
-  prefecture: gifu
-  name: みたけ暮らし
-  list: https://mitake-gurashi.jp/
   status: todo
   note: schede non riconosciute automaticamente
 - id: gifu-www2-city-ogaki-lg-jp-de41c9
@@ -4190,22 +4012,10 @@ sites:
   list: https://www.gifu-iju.com/
   status: todo
   note: schede non riconosciute automaticamente
-- id: gifu-shirakawa-ijuu-com-719a6d
+- id: gifu-minokamojikan-jp-be9ed4
   prefecture: gifu
-  name: 白川町移住・交流サポートセンター
-  list: https://shirakawa-ijuu.com/
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: gifu-godo-akiya-jp-69a1a5
-  prefecture: gifu
-  name: 神戸町空家バンク
-  list: http://godo-akiya.jp/
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: gifu-www-city-takayama-lg-jp-2b30ff
-  prefecture: gifu
-  name: 移住希望者向け空き家バンク
-  list: https://www.city.takayama.lg.jp/shisei/1003917/1003924.html
+  name: 美濃加茂市移住・定住情報サイト みのかも時間
+  list: https://minokamojikan.jp
   status: todo
   note: schede non riconosciute automaticamente
 - id: gifu-www-city-gujo-gifu-jp-458601
@@ -4249,19 +4059,25 @@ sites:
   name: 本巣市空き家バンク
   list: https://www.city.motosu.lg.jp/iju/0000000178.html
   status: pdf
-  note: 6 PDF
+  note: 5 PDF
 - id: gifu-www-city-mizunami-lg-jp-aa70c9
   prefecture: gifu
   name: 瑞浪市空き家・空き地バンク
   list: https://www.city.mizunami.lg.jp/kurashi/sumai/1001528/index.html
   status: pdf
   note: 3 PDF
+- id: gifu-www-city-hashima-lg-jp-9c99c2
+  prefecture: gifu
+  name: 羽島市空き家・空き地バンク
+  list: https://www.city.hashima.lg.jp/0000010196.html
+  status: pdf
+  note: 10 PDF
 - id: gifu-www-town-sekigahara-gifu-jp-35e3b6
   prefecture: gifu
   name: 関ケ原町空き家・空き地情報提供制度
   list: http://www.town.sekigahara.gifu.jp/4566.htm
   status: pdf
-  note: 30 PDF
+  note: 29 PDF
 - id: gifu-teiju-town-tomika-gifu-jp-93251d
   prefecture: gifu
   name: 富加町移住定住応援サイト
@@ -4274,18 +4090,17 @@ sites:
   list: https://ibigawa-t21401.akiya-athome.jp/
   status: delegated
   note: ospitato da LIFULL/At Home
-- id: gifu-www-city-hashima-lg-jp-9c99c2
-  prefecture: gifu
-  name: 羽島市空き家・空き地バンク
-  list: https://www.city.hashima.lg.jp/0000010196.html
-  status: delegated
-  note: rimanda a LIFULL/At Home
 - id: gifu-wanouchi-t21382-akiya-athome-jp-b76867
   prefecture: gifu
   name: 輪之内町空き家バンク
   list: https://wanouchi-t21382.akiya-athome.jp/
   status: delegated
   note: ospitato da LIFULL/At Home
+- id: gifu-mitake-gurashi-jp-3bc49f
+  prefecture: gifu
+  name: みたけ暮らし
+  list: https://mitake-gurashi.jp/
+  status: unreachable
 - id: gifu-www-hichiso-jp-90f502
   prefecture: gifu
   name: 七宗町田舎暮らしのススメ
@@ -4345,6 +4160,13 @@ sites:
   status: ok
   found: 1
   detail: /hamalife/eriasumai/akiyabanku\d+\.html$
+- id: shizuoka-www-city-shizuoka-lg-jp-a51756
+  prefecture: shizuoka
+  name: 静岡市空き家情報バンク物件情報
+  list: https://www.city.shizuoka.lg.jp/412_000032.html
+  status: ok
+  found: 8
+  detail: /s\d+/s\d+\.html$
 - id: shizuoka-www-city-mishima-shizuoka-jp-79d836
   prefecture: shizuoka
   name: 住むなら三島 中古住宅情報サイト
@@ -4356,6 +4178,12 @@ sites:
   prefecture: shizuoka
   name: 吉田町空き家バンク
   list: http://www.town.yoshida.shizuoka.jp/4776.htm
+  status: todo
+  note: schede non riconosciute automaticamente
+- id: shizuoka-www-fujinomiya-life-com-034c24
+  prefecture: shizuoka
+  name: 富士宮市移住定住ポータルサイト「Fujinomiya Life」
+  list: https://www.fujinomiya-life.com/
   status: todo
   note: schede non riconosciute automaticamente
 - id: shizuoka-www-town-kawazu-shizuoka-jp-5113d0
@@ -4376,18 +4204,24 @@ sites:
   list: https://www.city.makinohara.shizuoka.jp/site/makinohara-life/list8-229.html
   status: todo
   note: schede non riconosciute automaticamente
+- id: shizuoka-iju-pref-shizuoka-jp-4d89f5
+  prefecture: shizuoka
+  name: 静岡県公式移住・定住情報サイト「ゆとりすと静岡」
+  list: https://iju.pref.shizuoka.jp/living/158.html
+  status: todo
+  note: schede non riconosciute automaticamente
+- id: shizuoka-iju-city-izu-shizuoka-jp-2371b8
+  prefecture: shizuoka
+  name: いずぐらし
+  list: http://iju.city.izu.shizuoka.jp/query1.html?c1=2
+  status: pdf
+  note: 7 PDF
 - id: shizuoka-minamiizuijyu-jp-a2b214
   prefecture: shizuoka
   name: 南伊豆町・移住ポータルサイト
   list: https://minamiizuijyu.jp/akiyabank/index.html
   status: pdf
   note: 9 PDF
-- id: shizuoka-www-town-morimachi-shizuoka-jp-ec2747
-  prefecture: shizuoka
-  name: 森町空き家・空き地バンク
-  list: https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/teijusuishinka/ijukoryugakari/2/2/380.html
-  status: pdf
-  note: 25 PDF
 - id: https://akiya-bank.shizuoka.fudohsan.jp/html/fuji.html
   prefecture: shizuoka
   name: 静岡県宅地建物取引業協会空き家に関する総合サイト「空き家バンクしずおか」
@@ -4398,11 +4232,6 @@ sites:
   name: 静岡県宅地建物取引業協会空き家に関する総合サイト「空き家バンクしずおか」
   list: https://akiya-bank.shizuoka.fudohsan.jp/html/higashiizu.html
   status: blocked
-- id: shizuoka-iju-city-izu-shizuoka-jp-2371b8
-  prefecture: shizuoka
-  name: いずぐらし
-  list: http://iju.city.izu.shizuoka.jp/query1.html?c1=2
-  status: unreachable
 - id: shizuoka-www-city-shimoda-sizuoka-jp-237c5e
   prefecture: shizuoka
   name: 下田市空き家バンク
@@ -4412,11 +4241,6 @@ sites:
   prefecture: shizuoka
   name: 住んでごしまだ
   list: https://iju-shimada.jp/live/bank/
-  status: unreachable
-- id: shizuoka-www-fujinomiya-life-com-034c24
-  prefecture: shizuoka
-  name: 富士宮市移住定住ポータルサイト「Fujinomiya Life」
-  list: https://www.fujinomiya-life.com/
   status: unreachable
 - id: shizuoka-www-fujicity-iju-jp-894869
   prefecture: shizuoka
@@ -4447,16 +4271,6 @@ sites:
   prefecture: shizuoka
   name: 藤枝市中山間地域空き家バンク
   list: https://www.city.fujieda.shizuoka.jp/soshiki/shogyokankokyoku/chusankan/gyomu/1/index.html
-  status: unreachable
-- id: shizuoka-www-city-shizuoka-lg-jp-a51756
-  prefecture: shizuoka
-  name: 静岡市空き家情報バンク物件情報
-  list: https://www.city.shizuoka.lg.jp/412_000032.html
-  status: unreachable
-- id: shizuoka-iju-pref-shizuoka-jp-4d89f5
-  prefecture: shizuoka
-  name: 静岡県公式移住・定住情報サイト「ゆとりすと静岡」
-  list: https://iju.pref.shizuoka.jp/living/158.html
   status: unreachable
 - id: aichi-seto-life-jp-35dd20
   prefecture: aichi
@@ -4619,13 +4433,13 @@ sites:
   name: 南知多町空き家バンク
   list: https://www.town.minamichita.lg.jp/akiya/index.html
   status: pdf
-  note: 54 PDF
+  note: 56 PDF
 - id: aichi-www-city-toyota-aichi-jp-7f13a3
   prefecture: aichi
   name: 山村地域移住情報バンク
   list: https://www.city.toyota.aichi.jp/kurashi/sumai/teiju/ijyubank/index.html
   status: pdf
-  note: 19 PDF
+  note: 49 PDF
 - id: aichi-www-city-iwakura-aichi-jp-973eaf
   prefecture: aichi
   name: 岩倉市空き家バンク
@@ -4690,7 +4504,7 @@ sites:
   name: 伊勢市空家バンク制度
   list: https://www.city.ise.mie.jp/kurashi/hikkoshi_sumai/akiya/bank/index.html
   status: ok
-  found: 5
+  found: 7
   detail: /kurashi/hikkoshi_sumai/akiya/bank/touroku/\d+\.html$
 - id: mie-www-city-nabari-lg-jp-c28ffb
   prefecture: mie
@@ -4699,6 +4513,20 @@ sites:
   status: ok
   found: 5
   detail: /akiyabank/property/\d+/\d+\.html$
+- id: mie-www-town-taki-mie-jp-39884f
+  prefecture: mie
+  name: 多気町空き家バンク
+  list: http://www.town.taki.mie.jp/contents_detail.php?frmId=587
+  status: ok
+  found: 3
+  detail: /ijyu/\d+/\d+\.html$
+- id: mie-www-info-city-tsu-mie-jp-9892c6
+  prefecture: mie
+  name: 津市空き家情報バンク
+  list: https://www.info.city.tsu.mie.jp/www/akiya/index.html
+  status: ok
+  found: 10
+  detail: /ijuuouen/kurasu/\d+/\d+/\d+\.html$
 - id: mie-www-town-mie-kihoku-lg-jp-531dfb
   prefecture: mie
   name: 紀北町空き家バンク
@@ -4743,24 +4571,12 @@ sites:
   list: https://www.city.kuwana.lg.jp/index.cfm/28,0,314,844,html
   status: todo
   note: schede non riconosciute automaticamente
-- id: mie-www-city-kameyama-mie-jp-daa9f2
-  prefecture: mie
-  name: 亀山市空き家情報バンク
-  list: https://www.city.kameyama.mie.jp/docs/2021010500012/akiya_bank.html
-  status: pdf
-  note: 24 PDF
 - id: mie-www-city-iga-lg-jp-ab174e
   prefecture: mie
   name: 伊賀流空き家バンク
   list: https://www.city.iga.lg.jp/0000003823.html
   status: pdf
   note: 2 PDF
-- id: mie-www-town-taki-mie-jp-39884f
-  prefecture: mie
-  name: 多気町空き家バンク
-  list: http://www.town.taki.mie.jp/contents_detail.php?frmId=587
-  status: pdf
-  note: 1 PDF
 - id: mie-www-city-matsusaka-mie-jp-011a18
   prefecture: mie
   name: 松阪市ホームページ
@@ -4768,12 +4584,6 @@ sites:
   moved_from: https://www.city.matsusaka.mie.jp/site/ijyu-teijyu/matsusakashiakiyabanku.html
   status: pdf
   note: 8 PDF
-- id: mie-www-info-city-tsu-mie-jp-9892c6
-  prefecture: mie
-  name: 津市空き家情報バンク
-  list: https://www.info.city.tsu.mie.jp/www/akiya/index.html
-  status: pdf
-  note: 1 PDF
 - id: mie-www-town-kiho-lg-jp-1d89a7
   prefecture: mie
   name: 紀宝町ホームページ
@@ -4831,13 +4641,12 @@ sites:
   name: 鳥羽市空き家バンク
   list: https://www.city.toba.mie.jp/machi/akiyabank.html
   status: unreachable
-- id: shiga-move-takashima-jp-11dc8b
+- id: shiga-ritto-akiyabank-jp-f939c8
   prefecture: shiga
-  name: 高島で暮らそう
-  list: https://move-takashima.jp/sumai
-  status: ok
-  found: 2
-  detail: /house/\d+$
+  name: りっとう空き家バンク
+  list: https://ritto-akiyabank.jp/
+  status: todo
+  note: schede non riconosciute automaticamente
 - id: shiga-www-nagahama-capital-net-c7290b
   prefecture: shiga
   name: ナガハマキャピタル
@@ -4854,12 +4663,6 @@ sites:
   prefecture: shiga
   name: 滋賀県空き家バンクのご案内
   list: https://www.pref.shiga.lg.jp/ippan/kendoseibi/zyuutaku/19000.html
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: shiga-koisuru-akiya-com-db5148
-  prefecture: shiga
-  name: 米原市空き家・空き地バンク(恋する空き家プロジェクト)
-  list: https://koisuru-akiya.com/
   status: todo
   note: schede non riconosciute automaticamente
 - id: shiga-toyosato-shiga-akiya-jimdofree-com-f3ab75
@@ -4887,18 +4690,25 @@ sites:
   list: http://www.town.shiga-hino.lg.jp/category/27-9-2-0-0-0-0-0-0-0.html
   moved_from: http://www.town.shiga-hino.lg.jp/category_list.php?frmCd=21-7-2-0-0
   status: pdf
-  note: 32 PDF
+  note: 36 PDF
 - id: shiga-www-city-koka-lg-jp-649d66
   prefecture: shiga
   name: 甲賀市空き家バンク
   list: https://www.city.koka.lg.jp/9930.htm
   status: pdf
   note: 2 PDF
-- id: shiga-ritto-akiyabank-jp-f939c8
+- id: shiga-koisuru-akiya-com-db5148
   prefecture: shiga
-  name: りっとう空き家バンク
-  list: https://ritto-akiyabank.jp/
-  status: unreachable
+  name: 米原市空き家・空き地バンク(恋する空き家プロジェクト)
+  list: https://koisuru-akiya.com/
+  status: pdf
+  note: 1 PDF
+- id: shiga-move-takashima-jp-11dc8b
+  prefecture: shiga
+  name: 高島で暮らそう
+  list: https://move-takashima.jp/sumai
+  status: pdf
+  note: 2 PDF
 - id: shiga-www-city-otsu-lg-jp-cf1376
   prefecture: shiga
   name: 大津市空家バンク
@@ -4939,22 +4749,10 @@ sites:
   name: 高島市
   list: http://www.city.takashima.lg.jp/www/contents/1364358681852/index.html
   status: unreachable
-- id: kyoto-kyotohokuburenkei-jp-5a3f7f
-  prefecture: kyoto
-  name: たんたんターン
-  list: https://kyotohokuburenkei.jp/
-  status: ok
-  found: 13
 - id: kyoto-yawata-akiya-com-cec3c1
   prefecture: kyoto
   name: 一般社団法人 八幡市空き家バンク
   list: http://yawata-akiya.com/
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: kyoto-kyotohokuburenkei-jp-a7a10f
-  prefecture: kyoto
-  name: 京都府北部UIターンプロジェクト たんたんターン
-  list: http://kyotohokuburenkei.jp/akiyasearch/?kubun=buyrent&city=yosano
   status: todo
   note: schede non riconosciute automaticamente
 - id: kyoto-www-nancla-jp-fee192
@@ -4964,6 +4762,12 @@ sites:
   status: todo
   note: schede non riconosciute automaticamente
   needs_jp: true
+- id: kyoto-ijurikkoku-com-017c82
+  prefecture: kyoto
+  name: 移住立国あやべ
+  list: https://ijurikkoku.com
+  status: todo
+  note: schede non riconosciute automaticamente
 - id: kyoto-www-town-kumiyama-lg-jp-c8423f
   prefecture: kyoto
   name: 久御山町空き家バンク
@@ -5000,13 +4804,11 @@ sites:
   list: http://www.city.kizugawa.lg.jp/index.cfm/6,25902,12,484,html
   status: pdf
   note: 8 PDF
-- id: kyoto-www-town-kasagi-lg-jp-73fe6a
+- id: http://www.akiya-navi.com/city_kyotango_akiya_bank/
   prefecture: kyoto
-  name: 笠置町空き家バンク制度
-  list: https://www.town.kasagi.lg.jp/contents_detail.php?co=new&frmId=1130
-  moved_from: https://www.town.kasagi.lg.jp/contents_detail.php?co=kak&frmId=426
-  status: pdf
-  note: 3 PDF
+  name: 京丹後市定住空家情報バンク
+  list: http://www.akiya-navi.com/city_kyotango_akiya_bank/
+  status: blocked
 - id: kyoto-www-city-kameoka-kyoto-jp-5fc447
   prefecture: kyoto
   name: 亀岡市空き家バンク
@@ -5016,11 +4818,6 @@ sites:
   prefecture: kyoto
   name: 井手町空き家及び空き地バンク
   list: http://www.town.ide.kyoto.jp/soshiki/sousei/akiyaakitibanku/index.html
-  status: unreachable
-- id: kyoto-www-akiya-navi-com-8e9cb6
-  prefecture: kyoto
-  name: 京丹後市定住空家情報バンク
-  list: http://www.akiya-navi.com/city_kyotango_akiya_bank/
   status: unreachable
 - id: kyoto-www-kyotanabe-jp-576c35
   prefecture: kyoto
@@ -5041,11 +4838,6 @@ sites:
   prefecture: kyoto
   name: 宇治田原町ホームページ
   list: http://www.town.ujitawara.kyoto.jp/0000001429.html
-  status: unreachable
-- id: kyoto-ijurikkoku-com-017c82
-  prefecture: kyoto
-  name: 移住立国あやべ
-  list: https://ijurikkoku.com
   status: unreachable
 - id: kyoto-www-town-kyotamba-kyoto-jp-a4c328
   prefecture: kyoto
@@ -5069,7 +4861,7 @@ sites:
   name: あそべる能勢~移住生活応援サイト~
   list: http://www.town.nose.osaka.jp/kurashi/kyodo_machi/shisaku/1490.html
   status: pdf
-  note: 15 PDF
+  note: 12 PDF
 - id: osaka-www-city-suita-osaka-jp-bad163
   prefecture: osaka
   name: 吹田市空き家バンク制度
@@ -5094,12 +4886,6 @@ sites:
   list: https://www.city.ikeda.osaka.jp/kurashi_tetsuduki/kotu_jutaku/akiya/1548982962527.html
   status: pdf
   note: 1 PDF
-- id: osaka-www-city-izumisano-lg-jp-20a63b
-  prefecture: osaka
-  name: 泉佐野市空家バンク登録台帳
-  list: http://www.city.izumisano.lg.jp/kakuka/toshi/toshi/menu/teijuijusokusin/1427458826008.html
-  status: pdf
-  note: 5 PDF
 - id: osaka-www-city-ibaraki-osaka-jp-44602a
   prefecture: osaka
   name: 茨木市空き家バンク
@@ -5199,12 +4985,19 @@ sites:
   name: 高石市空き家バンク
   list: http://www.city.takaishi.lg.jp/kakuka/doboku/kentikujyuutaku_ka/akiya/kenchiku01.html
   status: unreachable
+- id: hyogo-sanda-portal-com-2ff9cf
+  prefecture: hyogo
+  name: さんだうぇるかむサイト
+  list: https://sanda-portal.com/akiyabank/
+  status: ok
+  found: 1
+  detail: /cgi\-bin/recruit\.php/\d+/list\?page_no=\d+$
 - id: hyogo-www-miki-akiyabank-com-1db90e
   prefecture: hyogo
   name: 三木市空き家バンク
   list: https://www.miki-akiyabank.com/
   status: ok
-  found: 15
+  found: 14
   detail: /article/\d+$
 - id: hyogo-classo-jp-dd3bab
   prefecture: hyogo
@@ -5212,24 +5005,25 @@ sites:
   list: https://classo.jp/
   status: ok
   found: 8
-- id: hyogo-teiju-takacho-net-5565d3
+- id: hyogo-www-town-sayo-lg-jp-a7d0cd
   prefecture: hyogo
-  name: 多可町・定住支援サイト「タカ、と。」
-  list: http://teiju.takacho.net/
+  name: 佐用定住・移住支援サイト「佐用にきて~な」
+  list: http://www.town.sayo.lg.jp/cms-sypher/teijyu/akiya/index.jsp
   status: ok
-  found: 4
+  found: 6
+  detail: /cms\-sypher/teijyu/akiya/detail\.jsp\?id=\d+$
 - id: hyogo-www-asago-akiyabank-jp-1d8687
   prefecture: hyogo
   name: 朝来市空き家バンク
   list: http://www.asago-akiyabank.jp/
   status: ok
-  found: 89
+  found: 87
 - id: hyogo-www-city-nishiwaki-lg-jp-5dc544
   prefecture: hyogo
   name: 西脇市空き家バンクホームページ
   list: https://www.city.nishiwaki.lg.jp/iju/akiya_bank/index.html
   status: ok
-  found: 54
+  found: 69
   detail: /iju/akiya_bank/\d+\.html$
 - id: hyogo-tonderu-local-com-ff1544
   prefecture: hyogo
@@ -5243,7 +5037,7 @@ sites:
   name: 養父市「空き家バンク」
   list: http://www.yabuakiyabank.jp
   status: ok
-  found: 3
+  found: 4
   detail: /\d+/$
 - id: hyogo-teiju-info-2e2df6
   prefecture: hyogo
@@ -5292,31 +5086,19 @@ sites:
   name: かみかわ空き家バンク
   list: http://www.town.kamikawa.hyogo.jp/class/0000000317.html
   status: pdf
-  note: 19 PDF
-- id: hyogo-sanda-portal-com-2ff9cf
-  prefecture: hyogo
-  name: さんだうぇるかむサイト
-  list: https://sanda-portal.com/akiyabank/
-  status: pdf
-  note: 11 PDF
-- id: hyogo-www-town-sayo-lg-jp-a7d0cd
-  prefecture: hyogo
-  name: 佐用定住・移住支援サイト「佐用にきて~な」
-  list: http://www.town.sayo.lg.jp/cms-sypher/teijyu/akiya/index.jsp
-  status: pdf
-  note: 2 PDF
+  note: 18 PDF
 - id: hyogo-www-city-kakogawa-lg-jp-f24a4e
   prefecture: hyogo
   name: 加古川市空き家バンク
   list: https://www.city.kakogawa.lg.jp/soshikikarasagasu/tosi_kekaku/jyutaku/akiya_akichi/akiyabank280501.html
   status: pdf
-  note: 13 PDF
+  note: 14 PDF
 - id: hyogo-www-suminiko-jp-dff605
   prefecture: hyogo
   name: 南あわじ市移住支援サイト 住みニコ
   list: https://www.suminiko.jp
   status: pdf
-  note: 1 PDF
+  note: 89 PDF
 - id: hyogo-www-town-hyogo-taishi-lg-jp-26ef4d
   prefecture: hyogo
   name: 太子町空き家・空き地バンク
@@ -5346,7 +5128,7 @@ sites:
   name: 淡路市空き家バンク
   list: http://www.awaji-teijyu.jp
   status: pdf
-  note: 72 PDF
+  note: 70 PDF
 - id: hyogo-www-town-hyogo-inami-lg-jp-6584eb
   prefecture: hyogo
   name: 空き家バンク制度
@@ -5390,6 +5172,11 @@ sites:
   name: 加東市空家等情報登録制度
   list: https://www.city.kato.lg.jp/kakukanogoannai/toshiseibibu/toshiseisakuka/jutaku/akiyakatuyou/buken_syoukai/index.html
   status: unreachable
+- id: hyogo-teiju-takacho-net-5565d3
+  prefecture: hyogo
+  name: 多可町・定住支援サイト「タカ、と。」
+  list: http://teiju.takacho.net/
+  status: unreachable
 - id: hyogo-www-city-himeji-lg-jp-b661b8
   prefecture: hyogo
   name: 姫路市空き家バンクについて
@@ -5430,8 +5217,7 @@ sites:
   name: 上北山村空き家バンク
   list: http://akiyaconcierge.com/area/kamikitayama/
   status: ok
-  found: 4
-  detail: /bank/\d+/$
+  found: 3
 - id: nara-gojocity-akiyabank-com-b9511e
   prefecture: nara
   name: 五條市空き家情報バンク
@@ -5487,7 +5273,7 @@ sites:
   name: 空き家コンシェルジュ
   list: http://akiyaconcierge.com/
   status: ok
-  found: 4
+  found: 2
   detail: /bank/\d+/$
 - id: nara-akiyaconcierge-com-a3d8ac
   prefecture: nara
@@ -5537,13 +5323,13 @@ sites:
   name: 御杖村空き家情報バンクデータベース
   list: https://www.vill.mitsue.nara.jp/kurashi/oshirase/1385.html
   status: pdf
-  note: 20 PDF
+  note: 19 PDF
 - id: nara-asukamura-jp-ca7465
   prefecture: nara
   name: 明日香村空き家等活用バンク制度
   list: https://asukamura.jp/akiya_bank/seido.html
   status: pdf
-  note: 46 PDF
+  note: 51 PDF
 - id: nara-www-vill-kurotaki-nara-jp-fa64ef
   prefecture: nara
   name: 黒滝村WEBサイト
@@ -5555,11 +5341,6 @@ sites:
   name: 平群町空き家バンク制度
   list: http://www.town.heguri.nara.jp/web/madoguchi/toshikensetsuka/toshikensetsuka08.html
   status: robots
-- id: http://yoshino-akiyabank.com/
-  prefecture: nara
-  name: 吉野町空き家バンク
-  list: http://yoshino-akiyabank.com/
-  status: blocked
 - id: nara-www-town-sango-nara-jp-a4b52e
   prefecture: nara
   name: 三郷町空き家バンク
@@ -5569,6 +5350,11 @@ sites:
   prefecture: nara
   name: 上牧町空き家・空き地バンク
   list: https://www.town.kanmaki.nara.jp/akiyabank/
+  status: unreachable
+- id: nara-yoshino-akiyabank-com-6ff2c4
+  prefecture: nara
+  name: 吉野町空き家バンク
+  list: http://yoshino-akiyabank.com/
   status: unreachable
 - id: nara-tenricity-akiyabank-com-e6cba0
   prefecture: nara
@@ -5608,12 +5394,6 @@ sites:
   list: http://teijyu.town.katsuragi.wakayama.jp/iju001/030/010/20150214164453.html
   status: todo
   note: schede non riconosciute automaticamente
-- id: wakayama-www-town-wakayama-inami-lg-jp-a869c6
-  prefecture: wakayama
-  name: 和歌山県印南町空き家バンク
-  list: http://www.town.wakayama-inami.lg.jp/contents_detail.php?co=cat&frmId=179&frmCd=3-6-8-0-0
-  status: pdf
-  note: 30 PDF
 - id: wakayama-www-city-hashimoto-lg-jp-a4adcb
   prefecture: wakayama
   name: 橋本市空家バンク
@@ -5625,7 +5405,7 @@ sites:
   name: 海南市空き家バンク
   list: http://www.city.kainan.lg.jp/kakubusho/machizukuribu/toshiseibika/akiya_kanren/1604298678291.html
   status: pdf
-  note: 100 PDF
+  note: 109 PDF
 - id: wakayama-www-wakayamagurashi-jp-b09bc4
   prefecture: wakayama
   name: わかやま空き家バンク
@@ -5642,6 +5422,13 @@ sites:
   name: 高野町空家登録制度
   list: http://www.town.koya.wakayama.jp/town/information/14315.html
   status: unreachable
+- id: tottori-www-city-kurayoshi-lg-jp-f1cb0d
+  prefecture: tottori
+  name: そうだ!倉吉で暮らそう
+  list: https://www.city.kurayoshi.lg.jp/iju/
+  status: ok
+  found: 2
+  detail: /\d+\.htm$
 - id: tottori-www-town-kotoura-tottori-jp-926ebf
   prefecture: tottori
   name: 琴浦町空き家ナビ
@@ -5661,18 +5448,12 @@ sites:
   name: 鳥取市空き家情報バンク
   list: https://www.city.tottori.lg.jp/page/5828.html
   status: ok
-  found: 8
+  found: 7
   detail: /page/\d+\.html$
 - id: tottori-koufunotayori-jp-efed25
   prefecture: tottori
   name: こうふのたより
   list: https://koufunotayori.jp/category/ijuu/akiyabank
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: tottori-www-city-kurayoshi-lg-jp-f1cb0d
-  prefecture: tottori
-  name: そうだ!倉吉で暮らそう
-  list: https://www.city.kurayoshi.lg.jp/iju/
   status: todo
   note: schede non riconosciute automaticamente
 - id: tottori-www-ietoti-jp-ac9d3e
@@ -5693,12 +5474,6 @@ sites:
   list: http://daisenlife.site
   status: todo
   note: schede non riconosciute automaticamente
-- id: tottori-www-nichinan-life-jp-223aaf
-  prefecture: tottori
-  name: 日南町まるごとバンク
-  list: https://www.nichinan-life.jp/
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: tottori-www-daisen-jp-9b5943
   prefecture: tottori
   name: 空き家・空き地情報
@@ -5716,13 +5491,13 @@ sites:
   name: 岩美町空き家活用情報システム
   list: http://www.iwami.gr.jp/dd.aspx?menuid=2134
   status: pdf
-  note: 20 PDF
+  note: 23 PDF
 - id: tottori-www-town-hino-tottori-jp-e0c6e0
   prefecture: tottori
   name: 日野町空き家バンク
   list: https://www.town.hino.tottori.jp/item/34906.htm#itemid34906
   status: pdf
-  note: 10 PDF
+  note: 11 PDF
 - id: tottori-www-pref-tottori-lg-jp-a0414a
   prefecture: tottori
   name: 鳥取県内市町村空き家バンク
@@ -5808,24 +5583,6 @@ sites:
   list: http://ohnansmilenavi.com
   status: todo
   note: schede non riconosciute automaticamente
-- id: shimane-www-kurashimanet-jp-4f9410
-  prefecture: shimane
-  name: くらしまねっと 市町村の空き家情報
-  list: https://www.kurashimanet.jp/lifestyle/house/shimane-akiya.html
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: shimane-deep-town-okuizumo-jp-e61437
-  prefecture: shimane
-  name: 奥出雲町定住支援サイトDeep Town Okuizumo/空き家バンク制度
-  list: https://deep-town-okuizumo.jp/bank
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: shimane-www-matsue-akiyabank-jp-a460b0
-  prefecture: shimane
-  name: 松江市空き家バンク
-  list: http://www.matsue-akiyabank.jp/
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: shimane-www-town-nishinoshima-shimane-jp-13e956
   prefecture: shimane
   name: 空き家・空き地バンク
@@ -5884,7 +5641,7 @@ sites:
   name: 久米南町空き家・空き地情報バンク
   list: https://www.town.kumenan.lg.jp/iju/property/property_list.html
   status: ok
-  found: 25
+  found: 28
   detail: /iju/property/\d+\.html$
 - id: okayama-www-city-takahashi-lg-jp-052d4e
   prefecture: okayama
@@ -5921,13 +5678,13 @@ sites:
   name: 備前市HP
   list: https://www.city.bizen.okayama.jp/site/bizen/868.html
   status: pdf
-  note: 42 PDF
+  note: 44 PDF
 - id: okayama-www-town-kibichuo-lg-jp-42968d
   prefecture: okayama
   name: 吉備中央町空き家バンク
   list: http://www.town.kibichuo.lg.jp/site/teijyu/1576.html
   status: pdf
-  note: 65 PDF
+  note: 63 PDF
 - id: okayama-www-town-nagi-okayama-jp-9706c9
   prefecture: okayama
   name: 奈義町空家バンク制度
@@ -5959,13 +5716,6 @@ sites:
   list: https://www.city.tamano.lg.jp/soshiki/20/2387.html
   status: pdf
   note: 7 PDF
-- id: okayama-www-city-kasaoka-okayama-jp-f78b76
-  prefecture: okayama
-  name: だから、笠岡で暮らしたい。
-  list: http://www.city.kasaoka.okayama.jp/site/teijyuu/57951.html
-  moved_from: http://www.city.kasaoka.okayama.jp/site/teijyuu/8894.html
-  status: delegated
-  note: rimanda a LIFULL/At Home
 - id: okayama-www-city-niimi-okayama-jp-2dfadf
   prefecture: okayama
   name: 新見市空き家情報バンク
@@ -5998,6 +5748,11 @@ sites:
   name: そうじゃ空き家百選
   list: https://www.city.soja.okayama.jp/miryoku/kurashi-bousai-kankyo/iju_teiju/iju_teiju_akiya.html
   status: unreachable
+- id: okayama-www-city-kasaoka-okayama-jp-f78b76
+  prefecture: okayama
+  name: だから、笠岡で暮らしたい。
+  list: http://www.city.kasaoka.okayama.jp/site/teijyuu/8894.html
+  status: unreachable
 - id: okayama-ibaragurashi-jp-818f02
   prefecture: okayama
   name: 井原市移住・定住支援ポータルサイト「いばらぐらし」
@@ -6026,16 +5781,10 @@ sites:
 - id: hiroshima-minto-hiroshima-jp-4fc7aa
   prefecture: hiroshima
   name: ひろしま空き家バンク「みんと。」(※一部対象外の地域あり)
-  list: https://minto-hiroshima.jp/akiya/
+  list: https://minto-hiroshima.jp/
   status: ok
-  found: 22
-- id: hiroshima-www-town-kitahiroshima-lg-jp-3afdcc
-  prefecture: hiroshima
-  name: 北広島町空き家バンク
-  list: https://www.town.kitahiroshima.lg.jp/site/teijuu-joho/1172.html
-  status: ok
-  found: 5
-  detail: /akiya/search/search\.php\?k_torokubi=\&k_kakaku_\d+=\d+\&k_kakaku_\d+=\d+\&k_chinryo_\d+=\d+\&k_chinryo_\d+=\d+\&k_nobeyuka_\d+=\d+\&k_nobeyuka_\d+=\d+\&k_shikichi_\d+=\d+\&k_shikichi_\d+=\d+\&k_keyword=\&k_no=\&search=\d+\&page=\d+$
+  found: 43
+  detail: /akiya/details/\?id=cmv\d+dotey\d+nni\d+rjtw\d+d\d+y\d+j\&cityIds\[\]=cm\d+z\d+d\d+qw\d+g\d+zgfx\d+vz\d+j$
 - id: hiroshima-www-akiota-jp-024fd7
   prefecture: hiroshima
   name: 安芸太田町空き家バンク制度の紹介
@@ -6081,18 +5830,18 @@ sites:
   list: http://www.town.sera.hiroshima.jp/kikaku/akiyabank.html
   status: pdf
   note: 3 PDF
+- id: hiroshima-www-town-kitahiroshima-lg-jp-3afdcc
+  prefecture: hiroshima
+  name: 北広島町空き家バンク
+  list: https://www.town.kitahiroshima.lg.jp/site/teijuu-joho/1172.html
+  status: pdf
+  note: 8 PDF
 - id: hiroshima-www-city-kure-lg-jp-8222ad
   prefecture: hiroshima
   name: 呉市空き家バンク
   list: http://www.city.kure.lg.jp/soshiki/46/akiyabankutopepezi.html
   status: pdf
   note: 1 PDF
-- id: hiroshima-www-town-osakikamijima-hiroshima-jp-6f03e4
-  prefecture: hiroshima
-  name: 大崎上島町空き家情報バンク
-  list: https://www.town.osakikamijima.hiroshima.jp/kurashi/sumai/1/1/2513.html
-  status: pdf
-  note: 20 PDF
 - id: hiroshima-www-akitakata-jp-7a4c29
   prefecture: hiroshima
   name: 安芸高田市空き家情報バンク
@@ -6112,21 +5861,6 @@ sites:
   list: https://www.city.hatsukaichi.hiroshima.jp/soshiki/53/23529.html
   status: pdf
   note: 1 PDF
-- id: https://akiya-bank.fudohsan.jp/一覧/買う/不動産会社/3827
-  prefecture: hiroshima
-  name: スマイミー
-  list: https://akiya-bank.fudohsan.jp/一覧/買う/不動産会社/3827
-  status: blocked
-- id: https://akiya-bank.fudohsan.jp/
-  prefecture: hiroshima
-  name: 広島空き家バンク
-  list: https://akiya-bank.fudohsan.jp/
-  status: blocked
-- id: https://akiya-bank.fudohsan.jp/soudan/html/guide/index.html
-  prefecture: hiroshima
-  name: 空き家バンク ひろしま空き家の窓口
-  list: https://akiya-bank.fudohsan.jp/soudan/html/guide/index.html
-  status: blocked
 - id: https://akiya-bank.fudohsan.jp/html/takehara.html
   prefecture: hiroshima
   name: 竹原市空き家バンク
@@ -6137,6 +5871,11 @@ sites:
   name: ひろしま空き家バンクみんと。
   list: https://minto-hiroshima.jp/area/takehara/#akiya_container
   status: unreachable
+- id: hiroshima-akiya-bank-fudohsan-jp-eea786
+  prefecture: hiroshima
+  name: スマイミー
+  list: https://akiya-bank.fudohsan.jp/一覧/買う/不動産会社/3827
+  status: unreachable
 - id: hiroshima-www-city-miyoshi-hiroshima-jp-af25bc
   prefecture: hiroshima
   name: 三次市空き家情報バンク
@@ -6146,6 +5885,11 @@ sites:
   prefecture: hiroshima
   name: 大竹市空き家バンク
   list: http://www.city.otake.hiroshima.jp/soshiki/kensetsu/toshikeikaku/gyomu/2/bannku/index.html
+  status: unreachable
+- id: hiroshima-akiya-bank-fudohsan-jp-fe6178
+  prefecture: hiroshima
+  name: 広島空き家バンク
+  list: https://akiya-bank.fudohsan.jp/
   status: unreachable
 - id: hiroshima-www-city-fuchu-hiroshima-jp-b5a51c
   prefecture: hiroshima
@@ -6172,40 +5916,38 @@ sites:
   name: 移住・定住支援サイト
   list: http://akiota-kurashi.com/sumai/akiyabank.html#no272
   status: unreachable
+- id: hiroshima-akiya-bank-fudohsan-jp-b80d74
+  prefecture: hiroshima
+  name: 空き家バンク ひろしま空き家の窓口
+  list: https://akiya-bank.fudohsan.jp/soudan/html/guide/index.html
+  status: unreachable
 - id: yamaguchi-www-sumusumuyamaguchi-jp-948670
   prefecture: yamaguchi
   name: '[山口市移住情報サイト]すむ住む山口'
   list: http://www.sumusumuyamaguchi.jp/akiyasbank/
   status: ok
-  found: 10
+  found: 8
 - id: yamaguchi-www-town-kaminoseki-lg-jp-3a25c4
   prefecture: yamaguchi
   name: 【上関町】空き家バンク制度について
   list: https://www.town.kaminoseki.lg.jp/%e4%b8%8a%e9%96%a2%e7%94%ba%e7%a9%ba%e3%81%8d%e5%ae%b6%e3%83%90%e3%83%b3%e3%82%af%e7%89%a9%e4%bb%b6%e4%b8%80%e8%a6%a7.html
   moved_from: http://www.town.kaminoseki.lg.jp/categorｙ/空き家バンク
   status: ok
-  found: 19
+  found: 18
 - id: yamaguchi-iwakuni-iju-jp-9f9548
   prefecture: yamaguchi
   name: 岩国田舎暮らしの道しるべ!
   list: https://iwakuni-iju.jp/akiyajoho
   status: ok
-  found: 31
+  found: 28
 - id: yamaguchi-www-town-hirao-lg-jp-a6ec0d
   prefecture: yamaguchi
   name: 平生町空家バンク
   list: https://www.town.hirao.lg.jp/kurashi/jyutaku/akiya/1457314685054.html
   moved_from: http://www.town.hirao.lg.jp/soshiki/chiiki/machi/teijyu_project/akiya/index.html
   status: ok
-  found: 26
+  found: 30
   detail: /soshiki/chiiki/sosei/teijyu_project/akiya/hirao_akiya_bukken/\d+\.html$
-- id: yamaguchi-sundemine-jp-8b97e8
-  prefecture: yamaguchi
-  name: 美祢市移住・定住支援サイト「すんでみ~ね」
-  list: https://sundemine.jp/
-  status: ok
-  found: 7
-  detail: /information/%e\d+%a\d+%ba%e\d+%\d+%\d+d%e\d+%ae%b\d+%e\d+%ad%\d+%e\d+%\d+%\d+%e\d+%a\d+%b\d+%e\d+%\d+%\d+%e\d+%\d+%b\d+%e\d+%\d+%af%e\d+%\d+%bb%e\d+%\d+c%b\d+%e\d+%\d+%a\d+%e\d+%bb%b\d+%e\d+%\d+%ae%e\d+%be%a\d+%e\d+%a\d+%bc%e\d+%\d+%b\d+%e\d+%ae%\d+a%e\d+%\d+%\d+%e\d+%a\d+%b\d+%ef%bc%\d+no\-\d+\-\d+/$
 - id: yamaguchi-www-town-abu-lg-jp-24d63c
   prefecture: yamaguchi
   name: 阿武町空き家バンク
@@ -6213,6 +5955,12 @@ sites:
   status: ok
   found: 10
   detail: /house/\d+/$
+- id: yamaguchi-ube-iju-jp-d64551
+  prefecture: yamaguchi
+  name: 宇部移住計画
+  list: https://ube-iju.jp/
+  status: todo
+  note: schede non riconosciute automaticamente
 - id: yamaguchi-www-city-hagi-lg-jp-5f3bb8
   prefecture: yamaguchi
   name: 萩暮らし応援サイト
@@ -6231,10 +5979,16 @@ sites:
   list: https://www.city.sanyo-onoda.lg.jp/soshiki/84/akiyabanku.html#qa
   status: pdf
   note: 14 PDF
+- id: yamaguchi-sundemine-jp-8b97e8
+  prefecture: yamaguchi
+  name: 美祢市移住・定住支援サイト「すんでみ~ね」
+  list: https://sundemine.jp/
+  status: pdf
+  note: 1 PDF
 - id: yamaguchi-www-nagatoteiju-com-59a028
   prefecture: yamaguchi
   name: 長門市定住支援
-  list: https://www.nagatoteiju.com/topics/entry24141.html
+  list: https://www.nagatoteiju.com/topics/entry25531.html
   moved_from: https://www.nagatoteiju.com/house
   status: pdf
   note: 6 PDF
@@ -6259,11 +6013,6 @@ sites:
   prefecture: yamaguchi
   name: 和木町ホームページ
   list: https://www.town.waki.lg.jp/akiyabank.html
-  status: unreachable
-- id: yamaguchi-ube-iju-jp-d64551
-  prefecture: yamaguchi
-  name: 宇部移住計画
-  list: https://ube-iju.jp/
   status: unreachable
 - id: yamaguchi-www-city-yanai-jp-fdf828
   prefecture: yamaguchi
@@ -6293,18 +6042,12 @@ sites:
   list: https://www.town.tokushima-tsurugi.lg.jp/iju/live/house/
   status: pdf
   note: 3 PDF
-- id: tokushima-www-miyoshi-i-tokushima-jp-d221ad
-  prefecture: tokushima
-  name: 三好市空き家バンク
-  list: https://www.miyoshi.i-tokushima.jp/docs/4873.html
-  status: pdf
-  note: 24 PDF
 - id: tokushima-www-town-tokushima-mugi-lg-jp-e49387
   prefecture: tokushima
   name: 牟岐町空き家バンク
   list: https://www.town.tokushima-mugi.lg.jp/docs/2018100300010/
   status: pdf
-  note: 8 PDF
+  note: 9 PDF
 - id: tokushima-www-town-minami-lg-jp-0505d4
   prefecture: tokushima
   name: 空き家情報の提供について
@@ -6377,18 +6120,6 @@ sites:
   list: http://www.kit-miki-kagawa.com/
   status: todo
   note: schede non riconosciute automaticamente
-- id: kagawa-www-city-kanonji-kagawa-jp-b3096b
-  prefecture: kagawa
-  name: 観音寺市空き家バンク
-  list: https://www.city.kanonji.kagawa.jp/soshiki/48/14824.html
-  status: pdf
-  note: 75 PDF
-- id: kagawa-www-town-tonosho-kagawa-jp-c2eb66
-  prefecture: kagawa
-  name: 香川県土庄町空き家バンク登録物件
-  list: https://www.town.tonosho.kagawa.jp/gyosei/iju/akiyabanku2/1510.html
-  status: pdf
-  note: 94 PDF
 - id: kagawa-www-kagawalife-jp-6a984e
   prefecture: kagawa
   name: かがわ住まいネット
@@ -6410,14 +6141,14 @@ sites:
   name: 上島町空き家バンク
   list: https://kamijima-life.jp/residence/archive/
   status: ok
-  found: 158
+  found: 161
   detail: /residences/\d+/$
 - id: ehime-www-kumakogen-jp-eb5c1d
   prefecture: ehime
   name: 久万高原町空き家バンク
   list: https://www.kumakogen.jp/site/iju/list98-409.html
   status: ok
-  found: 26
+  found: 27
   detail: /site/iju/\d+\.html$
 - id: ehime-iju-imabari-jp-10746e
   prefecture: ehime
@@ -6437,7 +6168,7 @@ sites:
   name: 大洲市空き家バンク
   list: http://www.city.ozu.ehime.jp/site/iju-teiju/
   status: ok
-  found: 4
+  found: 5
   detail: /akiyabank/\d+\-\d+\-\d+\.html$
 - id: ehime-toon-iju-com-509153
   prefecture: ehime
@@ -6465,7 +6196,14 @@ sites:
   name: 離島の空き家
   list: https://ritou-akiya.com/
   status: ok
-  found: 5
+  found: 6
+- id: ehime-kihoku-umiyama-kurashi-jp-7a3978
+  prefecture: ehime
+  name: 鬼北町空き家情報
+  list: https://kihoku.umiyama-kurashi.jp/
+  status: ok
+  found: 1
+  detail: /bukken_archive$
 - id: ehime-www-mitsuhamaru-com-256628
   prefecture: ehime
   name: ミツハマル
@@ -6490,27 +6228,15 @@ sites:
   list: https://www.city.uwajima.ehime.jp/site/ijyu/akiyabank.html
   status: pdf
   note: 7 PDF
-- id: ehime-www-town-ainan-ehime-jp-958b12
+- id: http://www.akiya-navi.com/niihama_akiya_bank/
   prefecture: ehime
-  name: 愛南町空き家情報バンク
-  list: https://www.town.ainan.ehime.jp/kurashi/tetsuduki/sumai/iju/ijujoho.html
-  status: pdf
-  note: 68 PDF
-- id: ehime-www-city-saijo-ehime-jp-65f742
-  prefecture: ehime
-  name: 西条市空き家バンク
-  list: http://www.city.saijo.ehime.jp/soshiki/ijyusuishin/akiya-bank.html
-  status: pdf
-  note: 107 PDF
+  name: 新居浜市空き家バンク
+  list: http://www.akiya-navi.com/niihama_akiya_bank/
+  status: blocked
 - id: ehime-e-iju-net-9f9652
   prefecture: ehime
   name: えひめ空き家情報バンク
   list: https://e-iju.net/akiya/public/Top
-  status: unreachable
-- id: ehime-www-akiya-navi-com-009e0c
-  prefecture: ehime
-  name: 新居浜市空き家バンク
-  list: http://www.akiya-navi.com/niihama_akiya_bank/
   status: unreachable
 - id: ehime-www-city-seiyo-ehime-jp-e44780
   prefecture: ehime
@@ -6522,17 +6248,12 @@ sites:
   name: 移住支援情報
   list: https://www.town.tobe.ehime.jp/soshiki/2/
   status: unreachable
-- id: ehime-kihoku-umiyama-kurashi-jp-7a3978
-  prefecture: ehime
-  name: 鬼北町空き家情報
-  list: https://kihoku.umiyama-kurashi.jp/
-  status: unreachable
 - id: kochi-www-ino-iju-jp-e072b7
   prefecture: kochi
   name: ハッピーいの町ターン
   list: https://www.ino-iju.jp/
   status: ok
-  found: 12
+  found: 11
   detail: /\d+$
 - id: kochi-iju-kitagawamura-jp-55ffd9
   prefecture: kochi
@@ -6559,7 +6280,7 @@ sites:
   name: 高知家で暮らす
   list: https://kochi-iju.jp/index.shtml
   status: ok
-  found: 8
+  found: 5
   detail: /house/details_\d+\.html$
 - id: kochi-www-city-nankoku-lg-jp-ec798b
   prefecture: kochi
@@ -6615,6 +6336,12 @@ sites:
   list: https://www.iju-join.jp
   status: todo
   note: schede non riconosciute automaticamente
+- id: kochi-hidakamura-net-981464
+  prefecture: kochi
+  name: 日高村空き家バンク
+  list: https://hidakamura.net/tag/空き家バンク/
+  status: todo
+  note: schede non riconosciute automaticamente
 - id: kochi-town-kochi-tsuno-lg-jp-5d6dad
   prefecture: kochi
   name: 津野町ホームページ 空き家情報登録物件
@@ -6625,12 +6352,6 @@ sites:
   prefecture: kochi
   name: 特定非営利活動法人暮らすさき
   list: http://www.kurasusaki.com/
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: kochi-www-city-kochi-konan-lg-jp-4e087f
-  prefecture: kochi
-  name: 香南住む~ず
-  list: https://www.city.kochi-konan.lg.jp/sumuzu/live/
   status: todo
   note: schede non riconosciute automaticamente
 - id: kochi-www-city-kami-lg-jp-163dff
@@ -6650,7 +6371,7 @@ sites:
   name: おち着くライフ
   list: http://www.town.ochi.kochi.jp/ijyu/house/index.htm
   status: pdf
-  note: 9 PDF
+  note: 8 PDF
 - id: kochi-www-city-tosashimizu-kochi-jp-4dcfef
   prefecture: kochi
   name: 土佐清水市移住希望者向け賃貸空き家情報
@@ -6682,11 +6403,6 @@ sites:
   prefecture: kochi
   name: 宿毛市空き家バンク
   list: https://www.city.sukumo.kochi.jp/docs-05/p040201.html
-  status: unreachable
-- id: kochi-hidakamura-net-981464
-  prefecture: kochi
-  name: 日高村空き家バンク
-  list: https://hidakamura.net/tag/空き家バンク/
   status: unreachable
 - id: kochi-tanocho-jp-08aaf3
   prefecture: kochi
@@ -6730,6 +6446,13 @@ sites:
   status: ok
   found: 5
   detail: /cgi\-bin/recruit\.php/\d+/detail/\d+\?ck=\d+$
+- id: fukuoka-itoshimalife-city-itoshima-lg-jp-0f4449
+  prefecture: fukuoka
+  name: 福岡県糸島市空き家バンク
+  list: https://itoshimalife.city.itoshima.lg.jp/live/bank/list/
+  status: ok
+  found: 12
+  detail: /live/bank/procedure/detail/\?id=\d+$
 - id: fukuoka-www-city-yukuhashi-fukuoka-jp-ad9b30
   prefecture: fukuoka
   name: 行橋市空き家バンク
@@ -6745,12 +6468,6 @@ sites:
   status: ok
   found: 46
   detail: /bank/\d+/\d+/\d+\.html$
-- id: fukuoka-sumitsuke-net-2d6d85
-  prefecture: fukuoka
-  name: SUMITSUKE那珂川
-  list: https://sumitsuke.net/
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: fukuoka-www-city-koga-fukuoka-jp-7eaccc
   prefecture: fukuoka
   name: 古賀市空き家・空き地バンク
@@ -6826,18 +6543,12 @@ sites:
   moved_from: http://www.city.nakama.lg.jp/kurashi/sumai/jutakuseisaku/bukkennjouhou.html
   status: todo
   note: schede non riconosciute automaticamente
-- id: fukuoka-www-town-koge-lg-jp-b9d5fc
-  prefecture: fukuoka
-  name: 空き家・空き地バンク
-  list: https://www.town.koge.lg.jp/ijyu_teiju/akiyaakitibank/index.html
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: fukuoka-www-city-ukiha-fukuoka-jp-b53ff6
   prefecture: fukuoka
   name: うきは市空き家バンク
   list: http://www.city.ukiha.fukuoka.jp/one_html3/pub/default.aspx?c_id=102
   status: pdf
-  note: 17 PDF
+  note: 20 PDF
 - id: fukuoka-www-town-yoshitomi-lg-jp-9c4d21
   prefecture: fukuoka
   name: すもうよしとみ
@@ -6897,7 +6608,7 @@ sites:
   name: 芦屋町空家・空地バンク
   list: https://www.town.ashiya.lg.jp/soshiki/7/1224.html
   status: pdf
-  note: 11 PDF
+  note: 12 PDF
 - id: fukuoka-www-city-buzen-lg-jp-2f44f4
   prefecture: fukuoka
   name: 豊前市空き家バンク
@@ -6972,11 +6683,6 @@ sites:
   name: 相島空き家バンク
   list: http://aino-shima.net./akiyabank/
   status: unreachable
-- id: fukuoka-itoshimalife-city-itoshima-lg-jp-0f4449
-  prefecture: fukuoka
-  name: 福岡県糸島市空き家バンク
-  list: https://itoshimalife.city.itoshima.lg.jp/live/bank/list/
-  status: unreachable
 - id: fukuoka-www-city-chikugo-lg-jp-809542
   prefecture: fukuoka
   name: 筑後市空き家バンク
@@ -6987,6 +6693,13 @@ sites:
   name: 遠賀町空き家バンク
   list: http://www.town.onga.lg.jp/kurashi/jutakujoho/akiya_bank.html
   status: unreachable
+- id: saga-www-city-ureshino-lg-jp-00c5d4
+  prefecture: saga
+  name: 【日本三大美肌の湯】佐賀県嬉野市空き家・空き地バンク
+  list: https://www.city.ureshino.lg.jp/kurashi/teiju/akiya.html
+  status: ok
+  found: 1
+  detail: /kurashi/teiju/akiya/_\d+\.html$
 - id: saga-www-city-imari-saga-jp-4ae53c
   prefecture: saga
   name: 伊万里市移住・定住支援サイト
@@ -7030,24 +6743,18 @@ sites:
   list: https://tomosuya.com/house/
   status: todo
   note: schede non riconosciute automaticamente
-- id: saga-www-shiroishi-town-jp-246b39
-  prefecture: saga
-  name: 白石町空き家・空き地バンク
-  list: https://www.shiroishi-town.jp/akiya/
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: saga-www-city-saga-kashima-lg-jp-894a63
   prefecture: saga
   name: 鹿島市空き家バンク
   list: https://www.city.saga-kashima.lg.jp/main/85.html
   status: todo
   note: schede non riconosciute automaticamente
-- id: saga-www-city-kanzaki-saga-jp-4a1df1
+- id: saga-www-town-tara-lg-jp-b9a8ec
   prefecture: saga
-  name: 神埼市空き家・空き地バンク(物件情報)
-  list: https://www.city.kanzaki.saga.jp/main/5359.html
+  name: 太良町空き家情報バンク
+  list: https://www.town.tara.lg.jp/kurashi/_3629/_1661.html
   status: pdf
-  note: 7 PDF
+  note: 4 PDF
 - id: saga-www-sagasmile-com-87bbd4
   prefecture: saga
   name: サガスマイル
@@ -7061,11 +6768,6 @@ sites:
   list: https://www.city.saga.lg.jp/main/51817.html
   status: delegated
   note: rimanda a LIFULL/At Home
-- id: saga-www-city-ureshino-lg-jp-00c5d4
-  prefecture: saga
-  name: 【日本三大美肌の湯】佐賀県嬉野市空き家・空き地バンク
-  list: https://www.city.ureshino.lg.jp/kurashi/teiju/akiya.html
-  status: unreachable
 - id: saga-www-town-miyaki-lg-jp-da092c
   prefecture: saga
   name: みやき町空き家バンク
@@ -7075,11 +6777,6 @@ sites:
   prefecture: saga
   name: 北部山間地域空き家バンク制度
   list: https://www.city.saga.lg.jp/main/41794.html
-  status: unreachable
-- id: saga-www-town-tara-lg-jp-b9a8ec
-  prefecture: saga
-  name: 太良町空き家情報バンク
-  list: https://www.town.tara.lg.jp/kurashi/_3629/_1661.html
   status: unreachable
 - id: saga-www-town-genkai-lg-jp-790bcf
   prefecture: saga
@@ -7106,7 +6803,7 @@ sites:
   name: させぼ暮らし
   list: https://sasebo-kurashi.jp/akiya/
   status: ok
-  found: 17
+  found: 18
   detail: /akiya/akiya\.php\?aid=\d+$
 - id: nagasaki-www-city-saikai-nagasaki-jp-1afb34
   prefecture: nagasaki
@@ -7156,7 +6853,7 @@ sites:
   name: 松浦市空き家バンク
   list: https://www.city-matsuura.jp/top/purpose/sumai/skiyabunk/3602.html
   status: pdf
-  note: 7 PDF
+  note: 8 PDF
 - id: https://www.city.minamishimabara.lg.jp/page7240.html
   prefecture: nagasaki
   name: 南島原市空き家(空き地)バンク
@@ -7197,7 +6894,7 @@ sites:
   name: あまくさライフ
   list: https://inaka.amakusa-web.jp/
   status: ok
-  found: 7
+  found: 5
   detail: /dynamic/info/pub/default\.aspx\?c_id=\d+$
 - id: kumamoto-kamiamakusa-life-jp-36dac6
   prefecture: kumamoto
@@ -7217,10 +6914,24 @@ sites:
 - id: kumamoto-minamiasoijyuu-jp-0a03f5
   prefecture: kumamoto
   name: 南阿蘇村移住サイト
-  list: https://minamiasoijyuu.jp/informations/p=12078/
+  list: https://minamiasoijyuu.jp/informations/p=14577/
   status: ok
-  found: 1
+  found: 2
   detail: /house/p=\d+/$
+- id: kumamoto-www-town-gyokuto-kumamoto-jp-2fe63e
+  prefecture: kumamoto
+  name: 玉東町空き家バンク
+  list: http://www.town.gyokuto.kumamoto.jp/gyokutoumatiakiya2/akiyagyokutoumati.html
+  status: ok
+  found: 2
+  detail: /dynamic/kosodateijyu/info/pub/default\.aspx\?c_id=\d+$
+- id: kumamoto-akiya-reihoku-kumamoto-jp-8e2d4f
+  prefecture: kumamoto
+  name: 苓北町空き家バンク
+  list: https://akiya.reihoku-kumamoto.jp/
+  status: ok
+  found: 2
+  detail: /dynamic/ijyu/info/pub/default\.aspx\?c_id=\d+$
 - id: kumamoto-www-city-aso-kumamoto-jp-88619c
   prefecture: kumamoto
   name: 阿蘇市空き家バンク
@@ -7243,19 +6954,6 @@ sites:
   prefecture: kumamoto
   name: 五木村 移住定住支援サイト(空き家バンク)
   list: https://www.vill.itsuki.lg.jp/dynamic/teijuu/info/pub/default.aspx?c_id=17&pg=1
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: kumamoto-hitoyoshi-life-jp-4707a7
-  prefecture: kumamoto
-  name: 人よしライフ
-  list: https://hitoyoshi-life.jp/empty/
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: kumamoto-www-town-nankan-lg-jp-6916e3
-  prefecture: kumamoto
-  name: 南関町空き家バンク
-  list: https://www.town.nankan.lg.jp/kurashi/kurashisodan/4283.html
-  moved_from: https://www.town.nankan.lg.jp/page1283.html
   status: todo
   note: schede non riconosciute automaticamente
 - id: kumamoto-www-town-taragi-lg-jp-802049
@@ -7289,22 +6987,10 @@ sites:
   list: https://www.city.minamata.lg.jp/dynamic/ijyu/info/pub/default.aspx?c_id=33
   status: todo
   note: schede non riconosciute automaticamente
-- id: kumamoto-www-town-tsunagi-lg-jp-318f8a
-  prefecture: kumamoto
-  name: 津奈木町移住定住サイト つなぎぐらし
-  list: http://www.town.tsunagi.lg.jp/teiju/
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: kumamoto-www-yunomae-kaziri-com-7c1f76
   prefecture: kumamoto
   name: 湯前町観光・移住定住情報サイト「ゆのまえかじり」
   list: https://www.yunomae-kaziri.com/
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: kumamoto-akiya-reihoku-kumamoto-jp-8e2d4f
-  prefecture: kumamoto
-  name: 苓北町空き家バンク
-  list: https://akiya.reihoku-kumamoto.jp/
   status: todo
   note: schede non riconosciute automaticamente
 - id: kumamoto-www-koshi-akiyabank-jp-57510e
@@ -7313,12 +6999,6 @@ sites:
   list: http://www.koshi-akiyabank.jp/
   status: pdf
   note: 8 PDF
-- id: kumamoto-www-town-gyokuto-kumamoto-jp-2fe63e
-  prefecture: kumamoto
-  name: 玉東町空き家バンク
-  list: http://www.town.gyokuto.kumamoto.jp/gyokutoumatiakiya2/akiyagyokutoumati.html
-  status: pdf
-  note: 3 PDF
 - id: http://www.city.yatsushiro.lg.jp/kiji0036921/index.html
   prefecture: kumamoto
   name: 八代市空き家バンク制度
@@ -7353,6 +7033,11 @@ sites:
   prefecture: kumamoto
   name: にしきで暮らさんね?
   list: http://nishiki-iju.club/akiya
+  status: unreachable
+- id: kumamoto-hitoyoshi-life-jp-4707a7
+  prefecture: kumamoto
+  name: 人よしライフ
+  list: https://hitoyoshi-life.jp/empty/
   status: unreachable
 - id: kumamoto-www-town-nagomi-lg-jp-13489d
   prefecture: kumamoto
@@ -7435,12 +7120,6 @@ sites:
   status: ok
   found: 12
   detail: /akiyabank/akiyabank/\d+\.html$
-- id: oita-iju-tsukumi-jp-0e9e8f
-  prefecture: oita
-  name: つくみde Life
-  list: https://iju-tsukumi.jp/
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: oita-bungoono-iju-com-6520e6
   prefecture: oita
   name: ぶんごおおの暮らし手帖
@@ -7453,22 +7132,10 @@ sites:
   list: https://usacitylive.com/
   status: todo
   note: schede non riconosciute automaticamente
-- id: oita-www-city-kitsuki-lg-jp-eda0f1
-  prefecture: oita
-  name: 杵築市移住定住ポータルサイト
-  list: https://www.city.kitsuki.lg.jp/teijuusokushin/index.html
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: oita-www-city-yufu-oita-jp-e6fb8f
   prefecture: oita
   name: 由布市移住・定住情報
   list: http://www.city.yufu.oita.jp/kurashi/sumai_akiya/akiya/
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: oita-bungotakada-iju-jp-60d751
-  prefecture: oita
-  name: 豊後高田市IJU支援サイト
-  list: https://bungotakada-iju.jp/
   status: todo
   note: schede non riconosciute automaticamente
 - id: oita-www-city-beppu-oita-jp-1782be
@@ -7482,7 +7149,12 @@ sites:
   name: 大分市住み替え情報バンクを利用しませんか
   list: http://www.city.oita.oita.jp/o168/kurashi/sumaijoho/1425962813262.html
   status: pdf
-  note: 82 PDF
+  note: 81 PDF
+- id: https://bungotakada-iju.jp/
+  prefecture: oita
+  name: 豊後高田市IJU支援サイト
+  list: https://bungotakada-iju.jp/
+  status: blocked
 - id: oita-iju-city-nakatsu-com-a0dcde
   prefecture: oita
   name: なかつ移住の窓口
@@ -7513,6 +7185,13 @@ sites:
   name: 農村回帰竹田市移住。定住支援サイト
   list: https://www.city.taketa.oita.jp/nouson/
   status: unreachable
+- id: miyazaki-life-kawaminami-jp-5f73a8
+  prefecture: miyazaki
+  name: 川南合衆国 住まいの情報
+  list: https://life-kawaminami.jp/house/
+  status: ok
+  found: 1
+  detail: /house/%e\d+%\d+%\d+%e\d+%a\d+%ba%e\d+%\d+%\d+d%e\d+%ae%b\d+%e\d+%\d+%\d+%e\d+%\d+%b\d+%e\d+%\d+%af\d+%e\d+%\d+%\d+%e\d+%\d+%a\d+%ef%bc%\d+%ef%bc%\d+%ef%bc%\d+%ef%bd%\d+%ef%bd%\d+%e\d+%\d+%af%e\d+%\d+%\d+%e\d+%\d+%a\d+%e\d+%\d+%\d+/$
 - id: miyazaki-nishimera-life-jp-4cba76
   prefecture: miyazaki
   name: 西米良村移住定住応援サイト1,000人が笑う村
@@ -7526,22 +7205,10 @@ sites:
   list: http://iju.pref.miyazaki.lg.jp/housebank/
   status: todo
   note: schede non riconosciute automaticamente
-- id: miyazaki-www-ebikyan-jp-f2314f
-  prefecture: miyazaki
-  name: えびの市定住促進サイト「きゃんせ!えびの」
-  list: http://www.ebikyan.jp/
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: miyazaki-www-itteki-org-15d193
   prefecture: miyazaki
   name: 一滴の会 高千穂町移住情報バンク
   list: https://www.itteki.org/bank-cx7t
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: miyazaki-sousei-town-kunitomi-miyazaki-jp-f865ba
-  prefecture: miyazaki
-  name: 国富町空き家バンク
-  list: http://sousei.town.kunitomi.miyazaki.jp/houselist/
   status: todo
   note: schede non riconosciute automaticamente
 - id: miyazaki-iju-miyazaki-city-jp-c3f341
@@ -7554,12 +7221,6 @@ sites:
   prefecture: miyazaki
   name: 小林市空き家バンク
   list: http://www.tenandoproject.com/akiyabank_list
-  status: todo
-  note: schede non riconosciute automaticamente
-- id: miyazaki-life-kawaminami-jp-5f73a8
-  prefecture: miyazaki
-  name: 川南合衆国 住まいの情報
-  list: https://life-kawaminami.jp/house/
   status: todo
   note: schede non riconosciute automaticamente
 - id: miyazaki-www-town-hinokage-lg-jp-9e2004
@@ -7612,16 +7273,16 @@ sites:
   list: https://www.city.miyakonojo.miyazaki.jp/site/akiyabank/
   status: pdf
   note: 1 PDF
+- id: https://shintomi.work/
+  prefecture: miyazaki
+  name: しんとみワーク
+  list: https://shintomi.work/
+  status: blocked
 - id: http://iju.town.takaharu.lg.jp/
   prefecture: miyazaki
   name: 移住の窓口 霧島のふもと高原町
   list: http://iju.town.takaharu.lg.jp/
   status: blocked
-- id: miyazaki-shintomi-work-233f75
-  prefecture: miyazaki
-  name: しんとみワーク
-  list: https://shintomi.work/
-  status: unreachable
 - id: miyazaki-www-town-gokase-miyazaki-jp-5bca38
   prefecture: miyazaki
   name: 五ヶ瀬においでよ
@@ -7668,12 +7329,6 @@ sites:
   status: ok
   found: 5
   detail: /soshiki/kikakuchoseika/\d+/\d+/\d+\.html$
-- id: kagoshima-www-city-kanoya-lg-jp-335b78
-  prefecture: kagoshima
-  name: かのやで暮らす
-  list: https://www.city.kanoya.lg.jp/iju/index.html
-  status: todo
-  note: schede non riconosciute automaticamente
 - id: kagoshima-www-city-makurazaki-lg-jp-dee1f4
   prefecture: kagoshima
   name: 住もう!まくらざき 空き家バンク
@@ -7702,7 +7357,7 @@ sites:
 - id: kagoshima-www-kurasu-wadomari-info-eda5a7
   prefecture: kagoshima
   name: 鹿児島県 沖永良部島 和泊町の移住情報サイトくらすわどまり 空き家バンク
-  list: http://www.kurasu-wadomari.info/category/ca-sumai
+  list: https://kurasu-wadomari.info/archives/16832
   moved_from: http://www.kurasu-wadomari.info/sumai/akiyabanku
   status: todo
   note: schede non riconosciute automaticamente
@@ -7742,7 +7397,13 @@ sites:
   name: 喜界町ホームページ
   list: https://www.town.kikai.lg.jp/kankou/kanko-iju/iju4.html
   status: pdf
-  note: 10 PDF
+  note: 11 PDF
+- id: kagoshima-www-city-amami-lg-jp-99e422
+  prefecture: kagoshima
+  name: 奄美市空き家バンク
+  list: http://www.city.amami.lg.jp/pjsenryaku/akiyabank/akiyariyoukibou.html
+  status: pdf
+  note: 4 PDF
 - id: kagoshima-www-city-soo-kagoshima-jp-dae365
   prefecture: kagoshima
   name: 曽於市空き家バンク
@@ -7760,26 +7421,20 @@ sites:
   name: 空き家バンク
   list: https://www.town.minamiosumi.lg.jp/kikaku/kurashi/sumai/akiya/akiya.html
   status: pdf
-  note: 47 PDF
+  note: 53 PDF
+- id: kagoshima-town-nakatane-kagoshima-jp-079a79
+  prefecture: kagoshima
+  name: 空き家情報
+  list: https://town.nakatane.kagoshima.jp/tiiki/kurashi/akiyajyouhou.html
+  moved_from: https://town.nakatane.kagoshima.jp/tiiki/kurashi/shushoku-rodo/u-i/akiyajoho.html
+  status: pdf
+  note: 2 PDF
 - id: kagoshima-www-city-kagoshima-izumi-lg-jp-77d188
   prefecture: kagoshima
   name: 出水市空き家バンク(空き家情報登録制度)
   list: https://www.city.kagoshima-izumi.lg.jp/page/page_00815.html
   status: delegated
   note: rimanda a LIFULL/At Home
-- id: kagoshima-www-city-tarumizu-lg-jp-53c914
-  prefecture: kagoshima
-  name: 垂水市公式ウェブサイト 空き家バンク
-  list: http://www.city.tarumizu.lg.jp/hisho/kurashi/sangyo/teju/akiya/index.html
-  moved_from: http://www.city.tarumizu.lg.jp/chiiki/kurashi/sangyo/teju/sokushin.html
-  status: todo
-  note: da ricontrollare (falso positivo del controllo regolamento)
-- id: kagoshima-www-city-amami-lg-jp-99e422
-  prefecture: kagoshima
-  name: 奄美市空き家バンク
-  list: http://www.city.amami.lg.jp/pjsenryaku/akiyabank/akiyariyoukibou.html
-  status: todo
-  note: da ricontrollare (falso positivo del controllo regolamento)
 - id: kagoshima-www-town-isen-kagoshima-jp-04c695
   prefecture: kagoshima
   name: Uターン・Iターン移住・定住。空き家情報
@@ -7814,11 +7469,6 @@ sites:
   prefecture: kagoshima
   name: 知名町ホームページ
   list: https://www.town.china.lg.jp/kikakushinkou/kurasu/jukyo/akiyabanku/index.html
-  status: unreachable
-- id: kagoshima-town-nakatane-kagoshima-jp-079a79
-  prefecture: kagoshima
-  name: 空き家情報
-  list: https://town.nakatane.kagoshima.jp/tiiki/kurashi/shushoku-rodo/u-i/akiyajoho.html
   status: unreachable
 - id: kagoshima-www-city-satsumasendai-lg-jp-c55ba2
   prefecture: kagoshima
